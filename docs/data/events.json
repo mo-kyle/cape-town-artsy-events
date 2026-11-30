@@ -1,41 +1,41 @@
 {
- "generatedAt": "2026-11-29T12:48:18.744Z",
+ "generatedAt": "2026-11-30T14:43:58.074Z",
  "region": "Western Cape, South Africa",
  "sources": [
   {
    "id": "quicket",
    "name": "Quicket",
    "url": "https://www.quicket.co.za",
-   "fetched": 1283,
-   "kept": 159,
-   "ms": 20282,
+   "fetched": 1289,
+   "kept": 156,
+   "ms": 21268,
    "error": null
   },
   {
    "id": "webtickets",
    "name": "Webtickets",
    "url": "https://www.webtickets.co.za/v2/category.aspx?itemid=1605050915&city=western-cape&when=anytime",
-   "fetched": 20,
-   "kept": 19,
-   "ms": 11054,
+   "fetched": 19,
+   "kept": 18,
+   "ms": 9985,
    "error": null
   },
   {
    "id": "eventbrite",
    "name": "Eventbrite",
    "url": "https://www.eventbrite.com/d/south-africa--cape-town/workshops--events/",
-   "fetched": 0,
-   "kept": 0,
-   "ms": 25296,
+   "fetched": 44,
+   "kept": 4,
+   "ms": 83709,
    "error": null
   },
   {
    "id": "meetup",
    "name": "Meetup",
    "url": "https://www.meetup.com/find/?location=za--Cape%20Town&source=EVENTS",
-   "fetched": 88,
-   "kept": 3,
-   "ms": 25009,
+   "fetched": 95,
+   "kept": 4,
+   "ms": 28351,
    "error": null
   }
  ],
@@ -125,7 +125,7 @@
    "label": "Rest of Western Cape"
   }
  ],
- "count": 180,
+ "count": 181,
  "events": [
   {
    "id": "webtickets:1600185548",
@@ -174,7 +174,7 @@
    "description": "The South African Museum, founded in 1825 and situated in the historic Company’s Gardens, has seen millions of visitors, attracted by the vast historical collection the museum has to offer, ranging from fossils to ancient insects and historical tools. A visit to this museum is not only culturally enriching, but the impressive natural collection will also ignite a spark of interest in learning more about the creatures with which we share our planet.\nPlease Note: Iziko Planetarium ticket purchase grants free access to the Iziko South African Museum\nPlease note: Winter Weekend Hours:\nSaturdays: 08h30 - 16h00\nLOADSHEDDING INFORMATION:\nclick here\nPlease be advised that Iziko SA museum is not…",
    "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1517169433",
    "image": "https://content.webtickets.co.za/Izikomuseum/panel_ISAM%20jpg_20230522_164638.jpg",
-   "start": "2026-11-28T22:00:00.000Z",
+   "start": "2026-11-29T22:00:00.000Z",
    "end": null,
    "allDay": true,
    "timezone": "Africa/Johannesburg",
@@ -211,7 +211,7 @@
    "description": "The Mother City’s premier public art museum, housing a vast and critically engaging collection of historical, modern and contemporary South African, African and international artworks. Selections from the Permanent Collection are rotated regularly to enable the museum to showcase a full programme of temporary exhibitions of paintings, works on paper, photography, sculpture, beadwork, textiles and architecture.\nSelections from the Permanent Collection regularly change to enable the museum to have a full programme of temporary exhibitions of paintings, works on paper, photography, sculpture, beadwork, textiles and architecture. These exhibitions provide insight into the extraordinary range of…",
    "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1527309559",
    "image": "https://content.webtickets.co.za/Izikomuseum/panel_ISANG%20jpg_20230522_163234.jpg",
-   "start": "2026-11-28T22:00:00.000Z",
+   "start": "2026-11-29T22:00:00.000Z",
    "end": null,
    "allDay": true,
    "timezone": "Africa/Johannesburg",
@@ -248,7 +248,7 @@
    "description": "As an institution committed to making a significant contribution to the development of contemporary art in Africa and its diaspora, Zeitz MOCAA features rotating temporary exhibitions and a dedicated space for its permanent Zeitz MOCAA Collection. The institution also supports educational, discursive and enrichment programmes related to its exhibitions as well as a Centre for Art Education and a project space for emerging artists.\nZeitz MOCAA is open Monday to Sunday from 10 am to 6 pm.\nAfrican Citizens can enjoy FREE entry on Africa Wednesdays, every week between 10 am to 1 pm, on presentation of a valid ID/Passport.",
    "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1467836816",
    "image": "https://content.webtickets.co.za/zeitzmocaa/panel_Zeitz_Exterior_13_cr%20Wianelle%20Briers_Belmond%20Southern%20Africa%20newsletter_20231129_124324.jpg",
-   "start": "2026-11-28T22:00:00.000Z",
+   "start": "2026-11-29T22:00:00.000Z",
    "end": null,
    "allDay": true,
    "timezone": "Africa/Johannesburg",
@@ -274,266 +274,6 @@
     "exhibitions"
    ],
    "score": 7,
-   "alsoOn": [],
-   "firstSeen": "2026-11-09T10:31:44.896Z"
-  },
-  {
-   "id": "webtickets:1506927291",
-   "source": "webtickets",
-   "sourceName": "Webtickets",
-   "sourceId": "1506927291",
-   "title": "Huguenot Memorial Museum",
-   "description": "The Huguenot Memorial Museum documents the gripping tale of the ruthless persecution of the Huguenots in France and the settlement of approximately three hundred of them at The Cape of Good hope in the late seventeeth century. Although they lost their language, the Huguenots made a larger contribution to the material and social development of the settlement at the Cape than the free burghers from the Dutch Republic or the German states.\nMondays – Saturdays: 09h00 - 17h00\nSundays: 09h00 – 17h00 (October – April)\nClosed Sundays: May - September\nPublic Holidays: 09h00 – 17h00\n(Closed on 1 January, Good Friday, 25 December)\n(Last ticket sale at 16h15)",
-   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1506927291",
-   "image": "https://content.webtickets.co.za/HuguenotMuseum/panel_1-Main1.jpg",
-   "start": "2026-11-29T07:00:00.000Z",
-   "end": null,
-   "allDay": false,
-   "timezone": "Africa/Johannesburg",
-   "venue": "Huguenot Memorial Museum, Franschhoek",
-   "address": "Huguenot Memorial Museum, Franschhoek",
-   "city": null,
-   "area": "winelands",
-   "lat": -33.91362052101078,
-   "lng": 19.124288935410213,
-   "price": {
-    "text": "R50 – R100",
-    "amount": 50,
-    "currency": "ZAR",
-    "free": false
-   },
-   "organiser": "HuguenotMuseum",
-   "sourceCategories": [
-    "Education",
-    "Museums, Visitors Centers",
-    "Tourism & Attractions"
-   ],
-   "categories": [
-    "exhibitions"
-   ],
-   "score": 5,
-   "alsoOn": [],
-   "firstSeen": "2026-11-09T10:31:44.896Z"
-  },
-  {
-   "id": "webtickets:1561334797",
-   "source": "webtickets",
-   "sourceName": "Webtickets",
-   "sourceId": "1561334797",
-   "title": "Turkish Mosaic Lamp Workshop",
-   "description": "Turkish Mosaic Lamp Workshops: Create, Connect, and Shine!\nUnleash your creativity and experience the magic of Turkish mosaic art!\nOur Mosaic Lamp Workshops offer a unique, hands-on opportunity to craft your very own stunning mosaic lamp. Perfect for all skill levels, these workshops combine art, culture, and fun in a warm and welcoming environment.\n-Design and assemble a stunning lamp , guided by skilled instructors.\n-Ideal for team-building, celebrations, or a fun day out.\nCandle Holder R500\nMini Table Lamp R950\nTable Lamp R1250\nSwan Lamp R1650\nAladdin Lamp R1750\nMini Moon Lamp R1850\nMoon Lamp R2050\nAll Lamp options Click here to see the lamp options",
-   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1561334797",
-   "image": "https://content.webtickets.co.za/TurquoiseHarmonyInstitute/panel_mosiactq_20250106_140621.jpg",
-   "start": "2026-11-29T07:30:00.000Z",
-   "end": null,
-   "allDay": false,
-   "timezone": "Africa/Johannesburg",
-   "venue": "Johannesburg, Prison Break Market",
-   "address": "Johannesburg, Prison Break Market",
-   "city": null,
-   "area": "western-cape",
-   "lat": null,
-   "lng": null,
-   "price": {
-    "text": "R750 – R2250",
-    "amount": 750,
-    "currency": "ZAR",
-    "free": false
-   },
-   "organiser": "TurquoiseHarmonyInstitute",
-   "sourceCategories": [
-    "Art, Design, Literature",
-    "Workshops & Classes"
-   ],
-   "categories": [
-    "craft"
-   ],
-   "score": 6.5,
-   "alsoOn": [],
-   "firstSeen": "2026-11-09T10:22:41.753Z"
-  },
-  {
-   "id": "webtickets:1606463354",
-   "source": "webtickets",
-   "sourceName": "Webtickets",
-   "sourceId": "1606463354",
-   "title": "Norval Foundation Picnic Tickets",
-   "description": "Enjoy a relaxing picnic at Norval Foundation, surrounded by the beautiful Sculpture Garden. Your picnic ticket includes a specially prepared picnic box to enjoy in the gardens, making it the perfect addition to your visit.Please note that wine and other beverages are not included and can be purchased separately. Kindly check your ticket options for the applicable garden or museum admission.\nPicnic Hours are between 10:00 - 16:00pm Wednesday - Saturday\nSunday - Public holiday 10:00 - 15:00",
-   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1606463354",
-   "image": "https://content.webtickets.co.za/NorvalFoundation/panel_d2a368a30950462ab00dd3c1508ead01.jpg",
-   "start": "2026-11-29T08:00:00.000Z",
-   "end": null,
-   "allDay": false,
-   "timezone": "Africa/Johannesburg",
-   "venue": "Norval Foundation Learning Centre, Steenberg,",
-   "address": "Norval Foundation Learning Centre, Steenberg, Western Cape",
-   "city": null,
-   "area": "cape-town",
-   "lat": -34.076106,
-   "lng": 18.428762,
-   "price": {
-    "text": "R100 – R600",
-    "amount": 100,
-    "currency": "ZAR",
-    "free": false
-   },
-   "organiser": "NorvalFoundation",
-   "sourceCategories": [
-    "Tourism & Attractions",
-    "Food & Drink",
-    "Nature"
-   ],
-   "categories": [
-    "exhibitions"
-   ],
-   "score": 4.5,
-   "alsoOn": [],
-   "firstSeen": "2026-11-19T12:20:29.508Z"
-  },
-  {
-   "id": "webtickets:1527098177",
-   "source": "webtickets",
-   "sourceName": "Webtickets",
-   "sourceId": "1527098177",
-   "title": "Iziko Planetarium and Digital Dome - Cape Town",
-   "description": "Adventure seekers, curious explorers, families, and friends visit the Iziko Planetarium and Digital Dome – Cape Town - for an unforgettable experience!\nEmbark on a multi-sensory journey through the space, science, and the human body from the comfort of your seat. From galaxies to atoms, and even the human body — explore it all through immersive 360° digital projections.\nThe Iziko Planetarium and Digital Dome – Cape Town is the most advanced digital planetarium on the African continent.\nThis world-class facility enables virtual voyages of the universe, offering an immersive experience through animation and 360° cinema.\nThis world-class facility makes virtual voyages of the universe…",
-   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1527098177",
-   "image": "https://content.webtickets.co.za/Izikomuseum/panel_Planetarium_Media%20Event%20jpg_20230522_164904.jpg",
-   "start": "2026-11-29T08:30:00.000Z",
-   "end": null,
-   "allDay": false,
-   "timezone": "Africa/Johannesburg",
-   "venue": "Iziko South African Museum, Queen Victoria Street, Gardens, Cape Town, South Africa",
-   "address": "Iziko South African Museum, Queen Victoria Street, Gardens, Cape Town, South Africa",
-   "city": null,
-   "area": "cape-town",
-   "lat": -33.9287876,
-   "lng": 18.4150541,
-   "price": {
-    "text": "R40 – R300",
-    "amount": 40,
-    "currency": "ZAR",
-    "free": false
-   },
-   "organiser": "Izikomuseum",
-   "sourceCategories": [
-    "Education",
-    "Museums, Visitors Centers",
-    "Tourism & Attractions"
-   ],
-   "categories": [
-    "exhibitions"
-   ],
-   "score": 10,
-   "alsoOn": [],
-   "firstSeen": "2026-11-09T10:31:44.896Z"
-  },
-  {
-   "id": "quicket:410113",
-   "source": "quicket",
-   "sourceName": "Quicket",
-   "sourceId": "410113",
-   "title": "Moonlit Ocean — Beginner Friendly Acrylic Art Class",
-   "description": "Moonlit Ocean — Beginner Friendly Acrylic Art Class\nCome discover your creative spirit and join me for a relaxed, fun painting session where you'll learn how to paint with acrylics while creating your own artwork\nNo previous painting experience is needed. I'll guide you step by step, introducing practical painting techniques as we work through the artwork together.\nLearn, Paint & Enjoy the Process\nThe aim isn't simply to finish a painting in three hours, some may, and some may not — my art classes are to learn skills you can continue using in your own painting beyond the art class itself.\nWhat's included.\nStep-by-step artist guidance.Acrylic paints, brushes, and all materials. Your own…",
-   "url": "https://www.quicket.co.za/events/410113-moonlit-ocean-beginner-friendly-acrylic-art-class/",
-   "image": "https://images.quicket.co.za/1027102_247_247.jpeg",
-   "start": "2026-11-29T12:00:00.000Z",
-   "end": "2026-11-29T15:00:00.000Z",
-   "allDay": false,
-   "timezone": "Africa/Johannesburg",
-   "venue": "PNA Canal Walk",
-   "address": "Century Boulevard, Century City, 7446, Cape Town, Western Cape, South Africa",
-   "city": "Cape Town",
-   "area": "cape-town",
-   "lat": -33.89184,
-   "lng": 18.51234,
-   "price": {
-    "text": "R340",
-    "amount": 340,
-    "currency": "ZAR",
-    "free": false
-   },
-   "organiser": "Robin Artist",
-   "sourceCategories": [
-    "Hobbies & Interests"
-   ],
-   "categories": [
-    "painting"
-   ],
-   "score": 7.5,
-   "alsoOn": [],
-   "firstSeen": "2026-11-24T14:26:00.319Z"
-  },
-  {
-   "id": "quicket:409130",
-   "source": "quicket",
-   "sourceName": "Quicket",
-   "sourceId": "409130",
-   "title": "Candle Making Workshop Montebello",
-   "description": "Candle-Making WorkshopJoin us on November 29th at Montebello in Newlands for a hands-on exploration of candle-making! Using a variety of waxes, you'll learn traditional and creative techniques to craft your own unique candles, learning the properties and best practices for a wide variety of waxes.From melting points and wick sizes to the art of fragrancing your candles\nWhat You'll Learn & Create:Dipped Candles – Build up layers of wax for classic taper candles.Carved Candles – Shape and sculpt your own unique designs.Rolled Beeswax Candles – Work with beeswax sheets for an easy, textured finish.Poured Candles – Mold and set candles in various forms.\nExperiment with different materials and…",
-   "url": "https://www.quicket.co.za/events/409130-candle-making-workshop-montebello/",
-   "image": "https://images.quicket.co.za/1024520_247_247.png",
-   "start": "2026-11-29T12:00:00.000Z",
-   "end": "2026-11-29T15:00:00.000Z",
-   "allDay": false,
-   "timezone": "Africa/Johannesburg",
-   "venue": "Montebello Design Centre",
-   "address": "31 Newlands Avenue, Newlands, 7700, Cape Town, Western Cape, South Africa",
-   "city": "Cape Town",
-   "area": "cape-town",
-   "lat": -33.9698029,
-   "lng": 18.45735,
-   "price": {
-    "text": "R550 – R1900",
-    "amount": 550,
-    "currency": "ZAR",
-    "free": false
-   },
-   "organiser": "Sol Tribe Creations",
-   "sourceCategories": [
-    "Hobbies & Interests"
-   ],
-   "categories": [
-    "candles-soap"
-   ],
-   "score": 7,
-   "alsoOn": [],
-   "firstSeen": "2026-11-17T12:39:03.638Z"
-  },
-  {
-   "id": "quicket:396298",
-   "source": "quicket",
-   "sourceName": "Quicket",
-   "sourceId": "396298",
-   "title": "Amorato Summer Wine Tasting",
-   "description": "Amorato Wine & Cocktail Tasting\nSip. Savour. Socialise.Step into an afternoon of elegance, flavour and unforgettable Cape Town views as Amorato Wines invites you to an exclusive Wine & Sangria Tasting Experience at One40Vue.Set against the sophisticated backdrop of 108 Short Market Street, enjoy an indulgent afternoon of carefully selected Amorato wines, refreshing sangria and great company. Whether you're a wine lover, a social butterfly or simply looking for the perfect way to spend your Sunday, this is an experience designed to be savoured.\nYour Ticket IncludesEntry to the Amorato Wine & Sangria Experience1 complimentary Amorato Sangria6 Amorato wine tastingsAn afternoon of music,…",
-   "url": "https://www.quicket.co.za/events/396298-amorato-summer-wine-tasting/",
-   "image": "https://images.quicket.co.za/0983342_247_247.jpeg",
-   "start": "2026-11-29T12:00:00.000Z",
-   "end": "2026-11-29T20:00:00.000Z",
-   "allDay": false,
-   "timezone": "Africa/Johannesburg",
-   "venue": "108 Shortmarket St",
-   "address": "108 Shortmarket Street, Cape Town City Centre, 8000, Cape Town, Western Cape, South Africa",
-   "city": "Cape Town",
-   "area": "cape-town",
-   "lat": -33.92054,
-   "lng": 18.4177341,
-   "price": {
-    "text": "R200",
-    "amount": 200,
-    "currency": "ZAR",
-    "free": false
-   },
-   "organiser": "Amorato Wine & Cocktail Tasting",
-   "sourceCategories": [
-    "Food & Drink"
-   ],
-   "categories": [
-    "tastings",
-    "festivals"
-   ],
-   "score": 8,
    "alsoOn": [],
    "firstSeen": "2026-11-09T10:31:44.896Z"
   },
@@ -575,6 +315,80 @@
    "firstSeen": "2026-11-09T10:31:44.896Z"
   },
   {
+   "id": "webtickets:1506927291",
+   "source": "webtickets",
+   "sourceName": "Webtickets",
+   "sourceId": "1506927291",
+   "title": "Huguenot Memorial Museum",
+   "description": "The Huguenot Memorial Museum documents the gripping tale of the ruthless persecution of the Huguenots in France and the settlement of approximately three hundred of them at The Cape of Good hope in the late seventeeth century. Although they lost their language, the Huguenots made a larger contribution to the material and social development of the settlement at the Cape than the free burghers from the Dutch Republic or the German states.\nMondays – Saturdays: 09h00 - 17h00\nSundays: 09h00 – 17h00 (October – April)\nClosed Sundays: May - September\nPublic Holidays: 09h00 – 17h00\n(Closed on 1 January, Good Friday, 25 December)\n(Last ticket sale at 16h15)",
+   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1506927291",
+   "image": "https://content.webtickets.co.za/HuguenotMuseum/panel_1-Main1.jpg",
+   "start": "2026-11-30T07:00:00.000Z",
+   "end": null,
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "Huguenot Memorial Museum, Franschhoek",
+   "address": "Huguenot Memorial Museum, Franschhoek",
+   "city": null,
+   "area": "winelands",
+   "lat": -33.91362052101078,
+   "lng": 19.124288935410213,
+   "price": {
+    "text": "R50 – R100",
+    "amount": 50,
+    "currency": "ZAR",
+    "free": false
+   },
+   "organiser": "HuguenotMuseum",
+   "sourceCategories": [
+    "Education",
+    "Museums, Visitors Centers",
+    "Tourism & Attractions"
+   ],
+   "categories": [
+    "exhibitions"
+   ],
+   "score": 5,
+   "alsoOn": [],
+   "firstSeen": "2026-11-09T10:31:44.896Z"
+  },
+  {
+   "id": "quicket:385193",
+   "source": "quicket",
+   "sourceName": "Quicket",
+   "sourceId": "385193",
+   "title": "Meditation and Pottery",
+   "description": "Enhance your creativity through a mediation session while doing pottery. Let your creativity express freely while being deeply connected with yourself. First time potter or expert, everyone is welcome. Tape into the unique expression of who your are by creating a pottery piece of art and understand the message from deep within.The session is from 5:30 to 7:30 on Monday, 30th of November.It is R 350 per person including clay. Come join us for this experience.",
+   "url": "https://www.quicket.co.za/events/385193-meditation-and-pottery/",
+   "image": "https://images.quicket.co.za/1022680_247_247.jpeg",
+   "start": "2026-11-30T15:30:00.000Z",
+   "end": "2026-11-30T17:30:00.000Z",
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "Clayheart Ceramics",
+   "address": "B24, Milnerton business park, corner of Racecourse and Koeberg road, Milnerton, 7441, Cape Town, Western Cape, South Africa",
+   "city": "Cape Town",
+   "area": "cape-town",
+   "lat": -33.86492,
+   "lng": 18.5100231,
+   "price": {
+    "text": "R350",
+    "amount": 350,
+    "currency": "ZAR",
+    "free": false
+   },
+   "organiser": "Mohela",
+   "sourceCategories": [
+    "Health & Wellness"
+   ],
+   "categories": [
+    "pottery"
+   ],
+   "score": 7,
+   "alsoOn": [],
+   "firstSeen": "2026-11-13T11:44:36.143Z"
+  },
+  {
    "id": "quicket:65165",
    "source": "quicket",
    "sourceName": "Quicket",
@@ -583,11 +397,10 @@
    "description": "Daily wine tours from Cape Town to Paarl and Wellington wine region.\nPrice of R1250.00 includes pickup and drop off in and around Cape Town, wine tasting fee at 4 wine estates and light lunch (own account). It excludes lunch, personal purchases and drinks.\nThis is a fun way to explore these two regions and to meet other traveler.\nYour guide will be entertaining you for the 8 hours and introduce you to the people that makes this such a special area.\nPickup is around Cape Town CBD from 08h00 and we will depart Cape Town around 09h00\nFirst winery stop will be at Fairview Winery to enjoy a cheese and wine tasting.\nSecond winery stop will be at Ridgeback Wine, which will also be the Lunch…",
    "url": "https://www.quicket.co.za/events/65165-schedule-wine-tour/",
    "image": "https://images.quicket.co.za/Q15_247_247.jpg",
-   "start": "2026-11-30T06:00:00.000Z",
+   "start": "2026-12-01T06:00:00.000Z",
    "end": null,
    "allDay": false,
    "dates": [
-    "2026-11-30T06:00:00.000Z",
     "2026-12-01T06:00:00.000Z",
     "2026-12-02T06:00:00.000Z",
     "2026-12-03T06:00:00.000Z",
@@ -888,17 +701,43 @@
    "firstSeen": "2026-11-09T10:31:44.896Z"
   },
   {
-   "id": "quicket:365063",
+   "id": "quicket:365064",
    "source": "quicket",
    "sourceName": "Quicket",
-   "sourceId": "365063",
-   "title": "DISTRICT SIX MUSEUM: NOVEMBER 2026 ADMISSION TICKETS",
+   "sourceId": "365064",
+   "title": "DISTRICT SIX MUSEUM: DECEMBER 2026 ADMISSION TICKETS",
    "description": "District Six was named the Sixth Municipal District of Cape Town in 1867. It was established as a mixed community of freed slaves, merchants, artisans, labourers and immigrants,\nDistrict Six was a vibrant centre with close links to the city and the port. By the beginning of the twentieth century, however, the process of removals and marginalisation had begun.\nThe first to be forced out were black South Africans who were displaced from the District in 1901. As the more prosperous moved away to the suburbs, the area became a neglected ward of the city.\nOn 11 February 1966 it was declared a white area under the Group Areas Act of 1950, and by 1982, the life of the community was over. More than…",
-   "url": "https://www.quicket.co.za/events/365063-district-six-museum-november-2026-admission-tickets/",
-   "image": "https://images.quicket.co.za/0893383_247_247.jpeg",
-   "start": "2026-11-30T07:00:00.000Z",
-   "end": "2026-11-30T13:00:00.000Z",
+   "url": "https://www.quicket.co.za/events/365064-district-six-museum-december-2026-admission-tickets/",
+   "image": "https://images.quicket.co.za/0893385_247_247.jpeg",
+   "start": "2026-12-01T07:00:00.000Z",
+   "end": null,
    "allDay": false,
+   "dates": [
+    "2026-12-01T07:00:00.000Z",
+    "2026-12-02T07:00:00.000Z",
+    "2026-12-03T07:00:00.000Z",
+    "2026-12-04T07:00:00.000Z",
+    "2026-12-05T07:00:00.000Z",
+    "2026-12-07T07:00:00.000Z",
+    "2026-12-08T07:00:00.000Z",
+    "2026-12-09T07:00:00.000Z",
+    "2026-12-10T07:00:00.000Z",
+    "2026-12-11T07:00:00.000Z",
+    "2026-12-12T07:00:00.000Z",
+    "2026-12-14T07:00:00.000Z",
+    "2026-12-15T07:00:00.000Z",
+    "2026-12-16T07:00:00.000Z",
+    "2026-12-17T07:00:00.000Z",
+    "2026-12-18T07:00:00.000Z",
+    "2026-12-19T07:00:00.000Z",
+    "2026-12-21T07:00:00.000Z",
+    "2026-12-22T07:00:00.000Z",
+    "2026-12-23T07:00:00.000Z",
+    "2026-12-28T07:00:00.000Z",
+    "2026-12-29T07:00:00.000Z",
+    "2026-12-30T07:00:00.000Z",
+    "2026-12-31T07:00:00.000Z"
+   ],
    "timezone": "Africa/Johannesburg",
    "venue": "25A Buitenkant St",
    "address": "25A Buitenkant Street, District Six, 8000, Cape Town, Western Cape, South Africa",
@@ -923,6 +762,44 @@
    "firstSeen": "2026-11-09T10:31:44.896Z"
   },
   {
+   "id": "webtickets:1527098177",
+   "source": "webtickets",
+   "sourceName": "Webtickets",
+   "sourceId": "1527098177",
+   "title": "Iziko Planetarium and Digital Dome - Cape Town",
+   "description": "Adventure seekers, curious explorers, families, and friends visit the Iziko Planetarium and Digital Dome – Cape Town - for an unforgettable experience!\nEmbark on a multi-sensory journey through the space, science, and the human body from the comfort of your seat. From galaxies to atoms, and even the human body — explore it all through immersive 360° digital projections.\nThe Iziko Planetarium and Digital Dome – Cape Town is the most advanced digital planetarium on the African continent.\nThis world-class facility enables virtual voyages of the universe, offering an immersive experience through animation and 360° cinema.\nThis world-class facility makes virtual voyages of the universe…",
+   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1527098177",
+   "image": "https://content.webtickets.co.za/Izikomuseum/panel_Planetarium_Media%20Event%20jpg_20230522_164904.jpg",
+   "start": "2026-12-01T07:00:00.000Z",
+   "end": null,
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "Iziko South African Museum, Queen Victoria Street, Gardens, Cape Town, South Africa",
+   "address": "Iziko South African Museum, Queen Victoria Street, Gardens, Cape Town, South Africa",
+   "city": null,
+   "area": "cape-town",
+   "lat": -33.9287876,
+   "lng": 18.4150541,
+   "price": {
+    "text": "R40 – R300",
+    "amount": 40,
+    "currency": "ZAR",
+    "free": false
+   },
+   "organiser": "Izikomuseum",
+   "sourceCategories": [
+    "Education",
+    "Museums, Visitors Centers",
+    "Tourism & Attractions"
+   ],
+   "categories": [
+    "exhibitions"
+   ],
+   "score": 10,
+   "alsoOn": [],
+   "firstSeen": "2026-11-09T10:31:44.896Z"
+  },
+  {
    "id": "quicket:364591",
    "source": "quicket",
    "sourceName": "Quicket",
@@ -931,11 +808,10 @@
    "description": "The Museum of Dogs is dedicated to celebrating dogs and exploring their role in history as comforters, friends, and workers through captivating stories and interactive displays. Proudly based in Cape Town, we invite visitors to join us in honouring these loyal companions.\nYou can buy tickets to visit the Museum online or onsite. Buy your ticket online and enjoy a FREE beer, glass of wine, or cool drink on us!",
    "url": "https://www.quicket.co.za/events/364591-museum-of-dogs-entry-tickets/",
    "image": "https://images.quicket.co.za/0916474_247_247.jpeg",
-   "start": "2026-11-30T08:00:00.000Z",
+   "start": "2026-12-01T08:00:00.000Z",
    "end": null,
    "allDay": false,
    "dates": [
-    "2026-11-30T08:00:00.000Z",
     "2026-12-01T08:00:00.000Z",
     "2026-12-02T08:00:00.000Z",
     "2026-12-03T08:00:00.000Z",
@@ -1122,11 +998,10 @@
    "description": "Step into the world of Brush & Brew at Life Is Good Café — where art, connection, and flavour meet under one roof in the heart of Woodstock.\nThis is more than a paint session. It’s a curated creative escape designed for those who want to slow down, sip intentionally, and rediscover the joy of creating with their own hands.\nLed by an experienced host, the session is relaxed, beginner-friendly, and welcoming to seasoned creatives alike. You’ll be guided step-by-step through a featured artwork while enjoying a freshly prepared meal and drink from our halal-friendly café.\nWhether you’re celebrating a birthday, planning a date, hosting a team-building session, or simply exploring Cape Town’s…",
    "url": "https://www.quicket.co.za/events/359091-brush-brew-sip-paint-experience-at-life-is-good-caf-woodstock-cape-town/",
    "image": "https://images.quicket.co.za/0879028_247_247.jpeg",
-   "start": "2026-11-30T09:00:00.000Z",
+   "start": "2026-12-01T09:00:00.000Z",
    "end": null,
    "allDay": false,
    "dates": [
-    "2026-11-30T09:00:00.000Z",
     "2026-12-01T09:00:00.000Z",
     "2026-12-02T09:00:00.000Z",
     "2026-12-03T09:00:00.000Z",
@@ -1365,103 +1240,6 @@
    "firstSeen": "2026-11-09T10:22:41.753Z"
   },
   {
-   "id": "quicket:385193",
-   "source": "quicket",
-   "sourceName": "Quicket",
-   "sourceId": "385193",
-   "title": "Meditation and Pottery",
-   "description": "Enhance your creativity through a mediation session while doing pottery. Let your creativity express freely while being deeply connected with yourself. First time potter or expert, everyone is welcome. Tape into the unique expression of who your are by creating a pottery piece of art and understand the message from deep within.The session is from 5:30 to 7:30 on Monday, 30th of November.It is R 350 per person including clay. Come join us for this experience.",
-   "url": "https://www.quicket.co.za/events/385193-meditation-and-pottery/",
-   "image": "https://images.quicket.co.za/1022680_247_247.jpeg",
-   "start": "2026-11-30T15:30:00.000Z",
-   "end": "2026-11-30T17:30:00.000Z",
-   "allDay": false,
-   "timezone": "Africa/Johannesburg",
-   "venue": "Clayheart Ceramics",
-   "address": "B24, Milnerton business park, corner of Racecourse and Koeberg road, Milnerton, 7441, Cape Town, Western Cape, South Africa",
-   "city": "Cape Town",
-   "area": "cape-town",
-   "lat": -33.86492,
-   "lng": 18.5100231,
-   "price": {
-    "text": "R350",
-    "amount": 350,
-    "currency": "ZAR",
-    "free": false
-   },
-   "organiser": "Mohela",
-   "sourceCategories": [
-    "Health & Wellness"
-   ],
-   "categories": [
-    "pottery"
-   ],
-   "score": 7,
-   "alsoOn": [],
-   "firstSeen": "2026-11-13T11:44:36.143Z"
-  },
-  {
-   "id": "quicket:365064",
-   "source": "quicket",
-   "sourceName": "Quicket",
-   "sourceId": "365064",
-   "title": "DISTRICT SIX MUSEUM: DECEMBER 2026 ADMISSION TICKETS",
-   "description": "District Six was named the Sixth Municipal District of Cape Town in 1867. It was established as a mixed community of freed slaves, merchants, artisans, labourers and immigrants,\nDistrict Six was a vibrant centre with close links to the city and the port. By the beginning of the twentieth century, however, the process of removals and marginalisation had begun.\nThe first to be forced out were black South Africans who were displaced from the District in 1901. As the more prosperous moved away to the suburbs, the area became a neglected ward of the city.\nOn 11 February 1966 it was declared a white area under the Group Areas Act of 1950, and by 1982, the life of the community was over. More than…",
-   "url": "https://www.quicket.co.za/events/365064-district-six-museum-december-2026-admission-tickets/",
-   "image": "https://images.quicket.co.za/0893385_247_247.jpeg",
-   "start": "2026-12-01T07:00:00.000Z",
-   "end": null,
-   "allDay": false,
-   "dates": [
-    "2026-12-01T07:00:00.000Z",
-    "2026-12-02T07:00:00.000Z",
-    "2026-12-03T07:00:00.000Z",
-    "2026-12-04T07:00:00.000Z",
-    "2026-12-05T07:00:00.000Z",
-    "2026-12-07T07:00:00.000Z",
-    "2026-12-08T07:00:00.000Z",
-    "2026-12-09T07:00:00.000Z",
-    "2026-12-10T07:00:00.000Z",
-    "2026-12-11T07:00:00.000Z",
-    "2026-12-12T07:00:00.000Z",
-    "2026-12-14T07:00:00.000Z",
-    "2026-12-15T07:00:00.000Z",
-    "2026-12-16T07:00:00.000Z",
-    "2026-12-17T07:00:00.000Z",
-    "2026-12-18T07:00:00.000Z",
-    "2026-12-19T07:00:00.000Z",
-    "2026-12-21T07:00:00.000Z",
-    "2026-12-22T07:00:00.000Z",
-    "2026-12-23T07:00:00.000Z",
-    "2026-12-28T07:00:00.000Z",
-    "2026-12-29T07:00:00.000Z",
-    "2026-12-30T07:00:00.000Z",
-    "2026-12-31T07:00:00.000Z"
-   ],
-   "timezone": "Africa/Johannesburg",
-   "venue": "25A Buitenkant St",
-   "address": "25A Buitenkant Street, District Six, 8000, Cape Town, Western Cape, South Africa",
-   "city": "Cape Town",
-   "area": "cape-town",
-   "lat": -33.9277344,
-   "lng": 18.4236946,
-   "price": {
-    "text": "Free – R65",
-    "amount": 0,
-    "currency": "ZAR",
-    "free": false,
-    "hasFreeOption": true
-   },
-   "organiser": "District Six Museum",
-   "sourceCategories": [],
-   "categories": [
-    "exhibitions"
-   ],
-   "score": 5,
-   "alsoOn": [],
-   "firstSeen": "2026-11-09T10:31:44.896Z"
-  },
-  {
    "id": "quicket:385953",
    "source": "quicket",
    "sourceName": "Quicket",
@@ -1497,6 +1275,44 @@
    "score": 4.5,
    "alsoOn": [],
    "firstSeen": "2026-11-09T10:22:41.753Z"
+  },
+  {
+   "id": "eventbrite:2004950197011",
+   "source": "eventbrite",
+   "sourceName": "Eventbrite",
+   "sourceId": "2004950197011",
+   "title": "CATARTIS - Preserving the Future - (The director will be in attendance)",
+   "description": "Directed by Ferdinando Vicentini Orgnani\nItaly, 2025 | 63 min | Documentary - In the original language with English subtitles",
+   "url": "https://www.eventbrite.it/e/catartis-preserving-the-future-the-director-will-be-in-attendance-tickets-2004950197011",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198153085%2F1805410754103%2F1%2Foriginal.20261117-120952?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.212&fp-y=0.45&s=31ca174b3b4860e4aa01a9220a7e2096",
+   "start": "2026-12-01T15:30:00.000Z",
+   "end": "2026-12-01T17:30:00.000Z",
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "South African National Gallery",
+   "address": "Government Avenue, Cape Town, WC 8001",
+   "city": "Cape Town",
+   "area": "cape-town",
+   "lat": -33.929023,
+   "lng": 18.4172166,
+   "price": null,
+   "organiser": null,
+   "sourceCategories": [
+    "Film",
+    "Film, Media & Entertainment",
+    "Screening",
+    "Sustainability",
+    "Écotech",
+    "greeninnovation",
+    "catartis",
+    "futurepreserve"
+   ],
+   "categories": [
+    "cooking"
+   ],
+   "score": 3,
+   "alsoOn": [],
+   "firstSeen": "2026-11-30T14:43:58.074Z"
   },
   {
    "id": "quicket:405487",
@@ -1544,6 +1360,44 @@
    "score": 3,
    "alsoOn": [],
    "firstSeen": "2026-11-21T11:54:37.173Z"
+  },
+  {
+   "id": "webtickets:1606463354",
+   "source": "webtickets",
+   "sourceName": "Webtickets",
+   "sourceId": "1606463354",
+   "title": "Norval Foundation Picnic Tickets",
+   "description": "Enjoy a relaxing picnic at Norval Foundation, surrounded by the beautiful Sculpture Garden. Your picnic ticket includes a specially prepared picnic box to enjoy in the gardens, making it the perfect addition to your visit.Please note that wine and other beverages are not included and can be purchased separately. Kindly check your ticket options for the applicable garden or museum admission.\nPicnic Hours are between 10:00 - 16:00pm Wednesday - Saturday\nSunday - Public holiday 10:00 - 15:00",
+   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1606463354",
+   "image": "https://content.webtickets.co.za/NorvalFoundation/panel_d2a368a30950462ab00dd3c1508ead01.jpg",
+   "start": "2026-12-02T08:00:00.000Z",
+   "end": null,
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "Norval Foundation Learning Centre, Steenberg,",
+   "address": "Norval Foundation Learning Centre, Steenberg, Western Cape",
+   "city": null,
+   "area": "cape-town",
+   "lat": -34.076106,
+   "lng": 18.428762,
+   "price": {
+    "text": "R100 – R600",
+    "amount": 100,
+    "currency": "ZAR",
+    "free": false
+   },
+   "organiser": "NorvalFoundation",
+   "sourceCategories": [
+    "Tourism & Attractions",
+    "Food & Drink",
+    "Nature"
+   ],
+   "categories": [
+    "exhibitions"
+   ],
+   "score": 4.5,
+   "alsoOn": [],
+   "firstSeen": "2026-11-19T12:20:29.508Z"
   },
   {
    "id": "quicket:406914",
@@ -1936,7 +1790,7 @@
    "sourceName": "Quicket",
    "sourceId": "399796",
    "title": "Friday Night Market at Boschendal",
-   "description": "Boschendal Friday Night Market\nJoin us for another season of magical evenings on the Werf, with good food, live music and Boschendal wines. Unwind, connect, and close the week with a memorable evening at the Boschendal Friday Night Market, held every Friday from 17:00 to 21:00.\nThis season, we’ve introduced a R50 adult entry ticket that includes a Boschendal stemless wine glass to use throughout the evening and take home. Under-18s enter free with a reserved ticket.\nPlease note: Our Night Market is a highlight of the season. Due to high demand, walk-in tickets will be subject to capacity limits, so please secure your tickets early to avoid disappointment! Tickets for the market are released…",
+   "description": "Boschendal Friday Night Market\nJoin us for another season of magical evenings on the Werf, with good food, live music and Boschendal wines. Unwind, connect, and close the week with a memorable evening at the Boschendal Friday Night Market, held every Friday from 17:00 to 21:00.\nThis season, we’ve introduced a R50 adult entry ticket that includes a Boschendal stemless wine glass to use throughout the evening and take home. Under-18s enter free with a reserved ticket.\nPlease note: Our Night Market is a highlight of the season. Due to high demand, walk-in tickets will be subject to capacity limits, so please secure your tickets early to avoid disappointment! We release tickets one month before…",
    "url": "https://www.quicket.co.za/events/399796-friday-night-market-at-boschendal/",
    "image": "https://images.quicket.co.za/0994963_247_247.jpeg",
    "start": "2026-12-04T15:00:00.000Z",
@@ -2259,6 +2113,43 @@
    "firstSeen": "2026-11-09T10:31:44.896Z"
   },
   {
+   "id": "webtickets:1561334797",
+   "source": "webtickets",
+   "sourceName": "Webtickets",
+   "sourceId": "1561334797",
+   "title": "Turkish Mosaic Lamp Workshop",
+   "description": "Turkish Mosaic Lamp Workshops: Create, Connect, and Shine!\nUnleash your creativity and experience the magic of Turkish mosaic art!\nOur Mosaic Lamp Workshops offer a unique, hands-on opportunity to craft your very own stunning mosaic lamp. Perfect for all skill levels, these workshops combine art, culture, and fun in a warm and welcoming environment.\n-Design and assemble a stunning lamp , guided by skilled instructors.\n-Ideal for team-building, celebrations, or a fun day out.\nCandle Holder R500\nMini Table Lamp R950\nTable Lamp R1250\nSwan Lamp R1650\nAladdin Lamp R1750\nMini Moon Lamp R1850\nMoon Lamp R2050\nAll Lamp options Click here to see the lamp options",
+   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1561334797",
+   "image": "https://content.webtickets.co.za/TurquoiseHarmonyInstitute/panel_mosiactq_20250106_140621.jpg",
+   "start": "2026-12-05T07:00:00.000Z",
+   "end": null,
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "Johannesburg, Prison Break Market",
+   "address": "Johannesburg, Prison Break Market",
+   "city": null,
+   "area": "western-cape",
+   "lat": null,
+   "lng": null,
+   "price": {
+    "text": "R750 – R2250",
+    "amount": 750,
+    "currency": "ZAR",
+    "free": false
+   },
+   "organiser": "TurquoiseHarmonyInstitute",
+   "sourceCategories": [
+    "Art, Design, Literature",
+    "Workshops & Classes"
+   ],
+   "categories": [
+    "craft"
+   ],
+   "score": 6.5,
+   "alsoOn": [],
+   "firstSeen": "2026-11-09T10:22:41.753Z"
+  },
+  {
    "id": "quicket:390277",
    "source": "quicket",
    "sourceName": "Quicket",
@@ -2367,43 +2258,6 @@
    "score": 13,
    "alsoOn": [],
    "firstSeen": "2026-11-17T12:39:03.638Z"
-  },
-  {
-   "id": "quicket:405739",
-   "source": "quicket",
-   "sourceName": "Quicket",
-   "sourceId": "405739",
-   "title": "Purl Jamming by.lara.h",
-   "description": "Purl Jamming – Stitch & Sip with by.lara.h\nA little yarn, a little colour, a little sipping and a whole lot of creativity!Join me for a fun, hands-on crochet workshop where we'll turn yarn into something fabulous! Whether you're a complete beginner or have dabbled in crochet before, this is your chance to slow down, get creative and make your very own statement bag.I'll guide you through the process, stitch by stitch, while we chat, sip and enjoy a relaxed morning of making.And the best part? You'll walk away with a beautiful handmade bag that YOU made!\nThe details:Date: Saturday, 5 December 2026Time: 10:00 – 14:00Cost: R850 per personSpaces: Limited to 10 people\nWhat's included?All yarn,…",
-   "url": "https://www.quicket.co.za/events/405739-purl-jamming-bylarah/",
-   "image": "https://images.quicket.co.za/Q13_247_247.jpg",
-   "start": "2026-12-05T08:00:00.000Z",
-   "end": "2026-12-05T12:00:00.000Z",
-   "allDay": false,
-   "timezone": "Africa/Johannesburg",
-   "venue": "8 Bermuda St",
-   "address": "8 Bermuda Street, Paarden Eiland, 7405, Cape Town, Western Cape, South Africa",
-   "city": "Cape Town",
-   "area": "cape-town",
-   "lat": -33.91223,
-   "lng": 18.47491,
-   "price": {
-    "text": "R850",
-    "amount": 850,
-    "currency": "ZAR",
-    "free": false
-   },
-   "organiser": "by.lara.h",
-   "sourceCategories": [
-    "Hobbies & Interests"
-   ],
-   "categories": [
-    "textiles",
-    "craft"
-   ],
-   "score": 4.5,
-   "alsoOn": [],
-   "firstSeen": "2026-11-09T10:22:41.753Z"
   },
   {
    "id": "quicket:401911",
@@ -3709,42 +3563,6 @@
    "firstSeen": "2026-11-13T11:44:36.143Z"
   },
   {
-   "id": "webtickets:1607513718",
-   "source": "webtickets",
-   "sourceName": "Webtickets",
-   "sourceId": "1607513718",
-   "title": "Christmas Cupcake Decorating",
-   "description": "Join us for Wanderfolk's 2026 Christmas event!\nWe are so excited to be hosting a festive cupcake decorating event at Norfolk Deli. You'll spend the afternoon decorating your cupcakes with different coloured icing and as many sprinkles as you can imagine! Then you'll get to take your beautiful cupcakes home with you (or snack on a few while you're decorating!)\nYour ticket also includes a beverage to keep you hydrated while you're decorating.",
-   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1607513718",
-   "image": "https://content.webtickets.co.za/wearewanderfolk/panel_3f92ac1c415d467a89fed4ddc585cd87.png",
-   "start": "2026-12-06T13:00:00.000Z",
-   "end": null,
-   "allDay": false,
-   "timezone": "Africa/Johannesburg",
-   "venue": "Norfolk Deli, Cape Town",
-   "address": "Norfolk Deli, Cape Town",
-   "city": null,
-   "area": "cape-town",
-   "lat": -33.9110598,
-   "lng": 18.3922715,
-   "price": {
-    "text": "From R475 to R890",
-    "amount": 475,
-    "currency": "ZAR",
-    "free": false
-   },
-   "organiser": "wearewanderfolk",
-   "sourceCategories": [
-    "Food & Drink"
-   ],
-   "categories": [
-    "cooking"
-   ],
-   "score": 5.5,
-   "alsoOn": [],
-   "firstSeen": "2026-11-13T11:44:36.143Z"
-  },
-  {
    "id": "quicket:409866",
    "source": "quicket",
    "sourceName": "Quicket",
@@ -4088,7 +3906,7 @@
    "sourceName": "Quicket",
    "sourceId": "401260",
    "title": "Friday Night Market at Boschendal",
-   "description": "Boschendal Friday Night Market\nJoin us for another season of magical evenings on the Werf, with good food, live music and Boschendal wines. Unwind, connect, and close the week with a memorable evening at the Boschendal Friday Night Market, held every Friday from 17:00 to 21:00.\nThis season, we’ve introduced a R50 adult entry ticket that includes a Boschendal stemless wine glass to use throughout the evening and take home. Under-18s enter free with a reserved ticket.\nPlease note: Our Night Market is a highlight of the season. Due to high demand, walk-in tickets will be subject to capacity limits, so please secure your tickets early to avoid disappointment! Tickets for the market are released…",
+   "description": "Boschendal Friday Night Market\nJoin us for another season of magical evenings on the Werf, with good food, live music and Boschendal wines. Unwind, connect, and close the week with a memorable evening at the Boschendal Friday Night Market, held every Friday from 17:00 to 21:00.\nThis season, we’ve introduced a R50 adult entry ticket that includes a Boschendal stemless wine glass to use throughout the evening and take home. Under-18s enter free with a reserved ticket.\nPlease note: Our Night Market is a highlight of the season. Due to high demand, walk-in tickets will be subject to capacity limits, so please secure your tickets early to avoid disappointment! We release tickets one month before…",
    "url": "https://www.quicket.co.za/events/401260-friday-night-market-at-boschendal/",
    "image": "https://images.quicket.co.za/0999378_247_247.jpeg",
    "start": "2026-12-11T15:00:00.000Z",
@@ -4526,6 +4344,44 @@
    "firstSeen": "2026-11-23T13:52:29.918Z"
   },
   {
+   "id": "eventbrite:2003706587341",
+   "source": "eventbrite",
+   "sourceName": "Eventbrite",
+   "sourceId": "2003706587341",
+   "title": "Pavement Art Revisited | Goodman Gallery Cape Town",
+   "description": "A workshop inspired by a happening in 1968, when 17 artists worked directly onto the pavement outside Goodman's first public gallery space.",
+   "url": "https://www.eventbrite.com/e/pavement-art-revisited-goodman-gallery-cape-town-tickets-2003706587341",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196268228%2F3012794343688%2F1%2Foriginal.20261021-114110?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=19a04c0aa22b78054ffafa0712771d50",
+   "start": "2026-12-12T11:00:00.000Z",
+   "end": "2026-12-12T13:00:00.000Z",
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "Goodman Gallery Cape Town",
+   "address": "37A Somerset Road, Cape Town, WC 8051",
+   "city": "Cape Town",
+   "area": "cape-town",
+   "lat": -33.9146996,
+   "lng": 18.4177847,
+   "price": null,
+   "organiser": null,
+   "sourceCategories": [
+    "Painting",
+    "Performing & Visual Arts",
+    "Attraction",
+    "pavementart",
+    "streetartshow",
+    "goodmangallery",
+    "urbancreativity",
+    "capetownart"
+   ],
+   "categories": [
+    "exhibitions"
+   ],
+   "score": 6,
+   "alsoOn": [],
+   "firstSeen": "2026-11-30T14:43:58.074Z"
+  },
+  {
    "id": "quicket:403889",
    "source": "quicket",
    "sourceName": "Quicket",
@@ -4560,6 +4416,48 @@
    "score": 7,
    "alsoOn": [],
    "firstSeen": "2026-11-09T10:22:41.753Z"
+  },
+  {
+   "id": "eventbrite:2005183905038",
+   "source": "eventbrite",
+   "sourceName": "Eventbrite",
+   "sourceId": "2005183905038",
+   "title": "Sandbaai Market",
+   "description": "Get ready to explore cool stalls and tasty treats at the Sandbaai Market—your new favorite weekend hangout!",
+   "url": "https://www.eventbrite.com/e/sandbaai-market-tickets-2005183905038",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198441282%2F135157983178%2F1%2Foriginal.20261121-094628?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=32a537df4df17277434cb65f3e623c01",
+   "start": "2026-12-12T12:00:00.000Z",
+   "end": "2026-12-12T17:00:00.000Z",
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "Sandbaai Saal Hermanus",
+   "address": "71 Main Road, Sandbaai, WC 7200",
+   "city": "Sandbaai",
+   "area": "western-cape",
+   "lat": -34.4229774,
+   "lng": 19.1973384,
+   "price": null,
+   "organiser": null,
+   "sourceCategories": [
+    "City/Town",
+    "Community & Culture",
+    "Festival or Fair",
+    "Communityevent",
+    "Market",
+    "Localvendors",
+    "Freshproduce",
+    "Saturdayvibes",
+    "food_and_drink",
+    "localartisans",
+    "handmadegoods",
+    "sandbaai_market"
+   ],
+   "categories": [
+    "festivals"
+   ],
+   "score": 5,
+   "alsoOn": [],
+   "firstSeen": "2026-11-30T14:43:58.074Z"
   },
   {
    "id": "quicket:410115",
@@ -6395,6 +6293,37 @@
    "firstSeen": "2026-11-09T10:31:44.896Z"
   },
   {
+   "id": "meetup:317431282",
+   "source": "meetup",
+   "sourceName": "Meetup",
+   "sourceId": "317431282",
+   "title": "🌿Create & Connect Social @ Majik Forest, Durbanville",
+   "description": "Close out the year on a calm, creative note! Welcome to **Cape Town Hobbies Social Club**—a low-stakes, friendly space to work on your portable hobbies side-by-side with others.\n\nWe are heading to the Northern Suburbs this Wednesday morning to enjoy the tranquil, shaded banks of **Majik Forest** in Durbanville for a festive year-end gathering to practise \"parallel play\" (doing our own things, together!).\n\n✨ **Attendees can bring things like:**\n\n* **Writing & Mind:** Creative writing, journalling, poetry, personal goal planning, or brain-training puzzles (crosswords, Sudoku, puzzle books).\n* **Casual Crafts:** Adult colouring-in books, sketching, knitting, crochet, embroidery, or mending a…",
+   "url": "https://www.meetup.com/cape-town-hobbyists-meetup-group/events/317431282/",
+   "image": "https://secure.meetupstatic.com/photos/event/3/d/d/c/highres_537135836.jpeg",
+   "start": "2026-12-30T09:00:00.000Z",
+   "end": null,
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "Majik Forest",
+   "address": "Van Riebeeckshof Rd, Van Riebeeckshof, Cape Town, 7530, South Africa, Cape Town",
+   "city": "Cape Town",
+   "area": "cape-town",
+   "lat": null,
+   "lng": null,
+   "price": null,
+   "organiser": "Cape Town Hobbies Social Club🌿",
+   "sourceCategories": [],
+   "categories": [
+    "textiles",
+    "paper",
+    "painting"
+   ],
+   "score": 7,
+   "alsoOn": [],
+   "firstSeen": "2026-11-30T14:43:58.074Z"
+  },
+  {
    "id": "quicket:359325",
    "source": "quicket",
    "sourceName": "Quicket",
@@ -6437,7 +6366,7 @@
    "sourceName": "Quicket",
    "sourceId": "403906",
    "title": "Friday Night Market at Boschendal",
-   "description": "Boschendal Friday Night Market\nJoin us for another season of magical evenings on the Werf, with good food, live music and Boschendal wines. Unwind, connect, and close the week with a memorable evening at the Boschendal Friday Night Market, held every Friday from 17:00 to 21:00.\nThis season, we’ve introduced a R50 adult entry ticket that includes a Boschendal stemless wine glass to use throughout the evening and take home. Under-18s enter free with a reserved ticket.\nPlease note: Our Night Market is a highlight of the season. Due to high demand, walk-in tickets will be subject to capacity limits, so please secure your tickets early to avoid disappointment! Tickets for the market are released…",
+   "description": "Boschendal Friday Night Market\nJoin us for another season of magical evenings on the Werf, with good food, live music and Boschendal wines. Unwind, connect, and close the week with a memorable evening at the Boschendal Friday Night Market, held every Friday from 17:00 to 21:00.\nThis season, we’ve introduced a R50 adult entry ticket that includes a Boschendal stemless wine glass to use throughout the evening and take home. Under-18s enter free with a reserved ticket.\nPlease note: Our Night Market is a highlight of the season. Due to high demand, walk-in tickets will be subject to capacity limits, so please secure your tickets early to avoid disappointment! We release tickets one month before…",
    "url": "https://www.quicket.co.za/events/403906-friday-night-market-at-boschendal/",
    "image": "https://images.quicket.co.za/1007400_247_247.jpeg",
    "start": "2027-01-01T15:00:00.000Z",
@@ -6609,7 +6538,7 @@
    "sourceName": "Quicket",
    "sourceId": "403907",
    "title": "Friday Night Market at Boschendal",
-   "description": "Boschendal Friday Night Market\nJoin us for another season of magical evenings on the Werf, with good food, live music and Boschendal wines. Unwind, connect, and close the week with a memorable evening at the Boschendal Friday Night Market, held every Friday from 17:00 to 21:00.\nThis season, we’ve introduced a R50 adult entry ticket that includes a Boschendal stemless wine glass to use throughout the evening and take home. Under-18s enter free with a reserved ticket.\nPlease note: Our Night Market is a highlight of the season. Due to high demand, walk-in tickets will be subject to capacity limits, so please secure your tickets early to avoid disappointment! Tickets for the market are released…",
+   "description": "Boschendal Friday Night Market\nJoin us for another season of magical evenings on the Werf, with good food, live music and Boschendal wines. Unwind, connect, and close the week with a memorable evening at the Boschendal Friday Night Market, held every Friday from 17:00 to 21:00.\nThis season, we’ve introduced a R50 adult entry ticket that includes a Boschendal stemless wine glass to use throughout the evening and take home. Under-18s enter free with a reserved ticket.\nPlease note: Our Night Market is a highlight of the season. Due to high demand, walk-in tickets will be subject to capacity limits, so please secure your tickets early to avoid disappointment! We release tickets one month before…",
    "url": "https://www.quicket.co.za/events/403907-friday-night-market-at-boschendal/",
    "image": "https://images.quicket.co.za/1007403_247_247.jpeg",
    "start": "2027-01-08T15:00:00.000Z",
@@ -6722,7 +6651,7 @@
    "sourceName": "Quicket",
    "sourceId": "403908",
    "title": "Friday Night Market at Boschendal",
-   "description": "Boschendal Friday Night Market\nJoin us for another season of magical evenings on the Werf, with good food, live music and Boschendal wines. Unwind, connect, and close the week with a memorable evening at the Boschendal Friday Night Market, held every Friday from 17:00 to 21:00.\nThis season, we’ve introduced a R50 adult entry ticket that includes a Boschendal stemless wine glass to use throughout the evening and take home. Under-18s enter free with a reserved ticket.\nPlease note: Our Night Market is a highlight of the season. Due to high demand, walk-in tickets will be subject to capacity limits, so please secure your tickets early to avoid disappointment! Tickets for the market are released…",
+   "description": "Boschendal Friday Night Market\nJoin us for another season of magical evenings on the Werf, with good food, live music and Boschendal wines. Unwind, connect, and close the week with a memorable evening at the Boschendal Friday Night Market, held every Friday from 17:00 to 21:00.\nThis season, we’ve introduced a R50 adult entry ticket that includes a Boschendal stemless wine glass to use throughout the evening and take home. Under-18s enter free with a reserved ticket.\nPlease note: Our Night Market is a highlight of the season. Due to high demand, walk-in tickets will be subject to capacity limits, so please secure your tickets early to avoid disappointment! We release tickets one month before…",
    "url": "https://www.quicket.co.za/events/403908-friday-night-market-at-boschendal/",
    "image": "https://images.quicket.co.za/1007405_247_247.jpeg",
    "start": "2027-01-15T15:00:00.000Z",
@@ -6796,7 +6725,7 @@
    "sourceName": "Quicket",
    "sourceId": "403909",
    "title": "Friday Night Market at Boschendal",
-   "description": "Boschendal Friday Night Market\nJoin us for another season of magical evenings on the Werf, with good food, live music and Boschendal wines. Unwind, connect, and close the week with a memorable evening at the Boschendal Friday Night Market, held every Friday from 17:00 to 21:00.\nThis season, we’ve introduced a R50 adult entry ticket that includes a Boschendal stemless wine glass to use throughout the evening and take home. Under-18s enter free with a reserved ticket.\nPlease note: Our Night Market is a highlight of the season. Due to high demand, walk-in tickets will be subject to capacity limits, so please secure your tickets early to avoid disappointment! Tickets for the market are released…",
+   "description": "Boschendal Friday Night Market\nJoin us for another season of magical evenings on the Werf, with good food, live music and Boschendal wines. Unwind, connect, and close the week with a memorable evening at the Boschendal Friday Night Market, held every Friday from 17:00 to 21:00.\nThis season, we’ve introduced a R50 adult entry ticket that includes a Boschendal stemless wine glass to use throughout the evening and take home. Under-18s enter free with a reserved ticket.\nPlease note: Our Night Market is a highlight of the season. Due to high demand, walk-in tickets will be subject to capacity limits, so please secure your tickets early to avoid disappointment! We release tickets one month before…",
    "url": "https://www.quicket.co.za/events/403909-friday-night-market-at-boschendal/",
    "image": "https://images.quicket.co.za/1007407_247_247.jpeg",
    "start": "2027-01-22T15:00:00.000Z",
@@ -7025,7 +6954,7 @@
    "sourceName": "Quicket",
    "sourceId": "403911",
    "title": "Friday Night Market at Boschendal",
-   "description": "Boschendal Friday Night Market\nJoin us for another season of magical evenings on the Werf, with good food, live music and Boschendal wines. Unwind, connect, and close the week with a memorable evening at the Boschendal Friday Night Market, held every Friday from 17:00 to 21:00.\nThis season, we’ve introduced a R50 adult entry ticket that includes a Boschendal stemless wine glass to use throughout the evening and take home. Under-18s enter free with a reserved ticket.\nPlease note: Our Night Market is a highlight of the season. Due to high demand, walk-in tickets will be subject to capacity limits, so please secure your tickets early to avoid disappointment! Tickets for the market are released…",
+   "description": "Boschendal Friday Night Market\nJoin us for another season of magical evenings on the Werf, with good food, live music and Boschendal wines. Unwind, connect, and close the week with a memorable evening at the Boschendal Friday Night Market, held every Friday from 17:00 to 21:00.\nThis season, we’ve introduced a R50 adult entry ticket that includes a Boschendal stemless wine glass to use throughout the evening and take home. Under-18s enter free with a reserved ticket.\nPlease note: Our Night Market is a highlight of the season. Due to high demand, walk-in tickets will be subject to capacity limits, so please secure your tickets early to avoid disappointment! We release tickets one month before…",
    "url": "https://www.quicket.co.za/events/403911-friday-night-market-at-boschendal/",
    "image": "https://images.quicket.co.za/1007409_247_247.jpeg",
    "start": "2027-01-29T15:00:00.000Z",
@@ -7160,7 +7089,7 @@
    "sourceName": "Quicket",
    "sourceId": "409924",
    "title": "Friday Night Market at Boschendal",
-   "description": "Boschendal Friday Night Market\nJoin us for another season of magical evenings on the Werf, with good food, live music and Boschendal wines. Unwind, connect, and close the week with a memorable evening at the Boschendal Friday Night Market, held every Friday from 17:00 to 21:00.\nThis season, we’ve introduced a R50 adult entry ticket that includes a Boschendal stemless wine glass to use throughout the evening and take home. Under-18s enter free with a reserved ticket.\nPlease note: Our Night Market is a highlight of the season. Due to high demand, walk-in tickets will be subject to capacity limits, so please secure your tickets early to avoid disappointment! Tickets for the market are released…",
+   "description": "Boschendal Friday Night Market\nJoin us for another season of magical evenings on the Werf, with good food, live music and Boschendal wines. Unwind, connect, and close the week with a memorable evening at the Boschendal Friday Night Market, held every Friday from 17:00 to 21:00.\nThis season, we’ve introduced a R50 adult entry ticket that includes a Boschendal stemless wine glass to use throughout the evening and take home. Under-18s enter free with a reserved ticket.\nPlease note: Our Night Market is a highlight of the season. Due to high demand, walk-in tickets will be subject to capacity limits, so please secure your tickets early to avoid disappointment! We release tickets one month before…",
    "url": "https://www.quicket.co.za/events/409924-friday-night-market-at-boschendal/",
    "image": "https://images.quicket.co.za/1026638_247_247.jpeg",
    "start": "2027-02-05T15:00:00.000Z",
@@ -7237,9 +7166,9 @@
    "title": "Vergesig Farm Annual Harvest Festival",
    "description": "Join us on Vergesig Farm in the beautiful Piket-Bo-Berg for our annual Harvest Festival — a joyful celebration of the season’s harvest.\nWe are a family-run, certified organic and biodynamic farm growing apples and pears with care for the soil and the earth. Each year, as the harvest draws to a close, we open our gates to share the magic of farm life with our community.\nCome enjoy a full day on the farm with apple picking, tractor rides, games, candle making, face painting, farm tours, and visits to our friendly chickens and cows. Families and young children are warmly welcome.\nEach ticket includes a welcome bag and entrance to the farm, plus the chance to fill a bag of fresh organic apples…",
    "url": "https://www.quicket.co.za/events/391206-vergesig-farm-annual-harvest-festival/",
-   "image": "https://images.quicket.co.za/0968048_247_247.jpeg",
+   "image": "https://images.quicket.co.za/Q7_247_247.jpg",
    "start": "2027-02-06T07:00:00.000Z",
-   "end": "2027-02-06T12:00:00.000Z",
+   "end": "2027-02-06T13:00:00.000Z",
    "allDay": false,
    "timezone": "Africa/Johannesburg",
    "venue": "Vergesig Farm",
@@ -7341,6 +7270,79 @@
    "score": 5,
    "alsoOn": [],
    "firstSeen": "2026-11-11T11:35:42.776Z"
+  },
+  {
+   "id": "quicket:410983",
+   "source": "quicket",
+   "sourceName": "Quicket",
+   "sourceId": "410983",
+   "title": "Friday Night Market at Boschendal",
+   "description": "Boschendal Friday Night Market\nJoin us for another season of magical evenings on the Werf, with good food, live music and Boschendal wines. Unwind, connect, and close the week with a memorable evening at the Boschendal Friday Night Market, held every Friday from 17:00 to 21:00.\nThis season, we’ve introduced a R50 adult entry ticket that includes a Boschendal stemless wine glass to use throughout the evening and take home. Under-18s enter free with a reserved ticket.\nPlease note: Our Night Market is a highlight of the season. Due to high demand, walk-in tickets will be subject to capacity limits, so please secure your tickets early to avoid disappointment! Tickets for the market are released…",
+   "url": "https://www.quicket.co.za/events/410983-friday-night-market-at-boschendal/",
+   "image": "https://images.quicket.co.za/1031125_247_247.jpeg",
+   "start": "2027-02-12T15:00:00.000Z",
+   "end": "2027-02-12T19:00:00.000Z",
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "Boschendal Wine Estate",
+   "address": "Boschendal Estate, Pniel Road, Groot, Franschhoek, 7690, South Africa, 7690, Franschhoek, Western Cape, South Africa",
+   "city": "Franschhoek",
+   "area": "winelands",
+   "lat": -33.87749,
+   "lng": 18.97273,
+   "price": {
+    "text": "Free – R50",
+    "amount": 0,
+    "currency": "ZAR",
+    "free": false,
+    "hasFreeOption": true
+   },
+   "organiser": "Boschendal",
+   "sourceCategories": [
+    "Food & Drink"
+   ],
+   "categories": [
+    "festivals"
+   ],
+   "score": 5,
+   "alsoOn": [],
+   "firstSeen": "2026-11-30T14:43:58.074Z"
+  },
+  {
+   "id": "quicket:411034",
+   "source": "quicket",
+   "sourceName": "Quicket",
+   "sourceId": "411034",
+   "title": "Sip & Savour Galentines wine and food experience",
+   "description": "Join us for our 3rd edition of the SIP & Savour wine club. We are delighted that our guests love our events. Our next one will be all about love of friendships and gathering to join Bessie and Spijker wines to tantalise our tastebuds. <img class=\"img-responsive\" src=\"//images.quicket.co.za/103",
+   "url": "https://www.quicket.co.za/events/411034-sip-savour-galentines-wine-and-food-experience/",
+   "image": "https://images.quicket.co.za/1031234_247_247.jpeg",
+   "start": "2027-02-13T17:00:00.000Z",
+   "end": "2027-02-13T20:30:00.000Z",
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "39 Winfell St",
+   "address": "39 Winfell Street, Cape Farms, 7441, Cape Town, Western Cape, South Africa",
+   "city": "Cape Town",
+   "area": "cape-town",
+   "lat": -33.7874146,
+   "lng": 18.5111027,
+   "price": {
+    "text": "R600",
+    "amount": 600,
+    "currency": "ZAR",
+    "free": false
+   },
+   "organiser": "Sip & Savour wine club",
+   "sourceCategories": [
+    "Food & Drink"
+   ],
+   "categories": [
+    "tastings"
+   ],
+   "score": 4,
+   "alsoOn": [],
+   "firstSeen": "2026-11-30T14:43:58.074Z"
   },
   {
    "id": "quicket:396707",
@@ -7731,8 +7733,8 @@
    "lat": -34.0682755,
    "lng": 18.8235531,
    "price": {
-    "text": "R350",
-    "amount": 350,
+    "text": "R395",
+    "amount": 395,
     "currency": "ZAR",
     "free": false
    },
@@ -8116,6 +8118,49 @@
    "score": 5,
    "alsoOn": [],
    "firstSeen": "2026-11-10T11:57:11.406Z"
+  },
+  {
+   "id": "eventbrite:1995176914861",
+   "source": "eventbrite",
+   "sourceName": "Eventbrite",
+   "sourceId": "1995176914861",
+   "title": "TECHSPO Cape Town 2027 Technology Expo (AI ~ SaaS ~ AdTech ~ MarTech)",
+   "description": "TECHSPO Cape Town Technology Expo (AI ~ SaaS ~ Internet ~ Mobile ~ AdTech ~ MarTech) - October 7, 2027  - Cape Town, South Africa",
+   "url": "https://www.eventbrite.com/e/techspo-cape-town-2027-technology-expo-ai-saas-adtech-martech-tickets-1995176914861",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196025982%2F167645577512%2F1%2Foriginal.20261018-022948?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=dba55c2b8d5501315afac0a24d1f34be",
+   "start": "2027-10-07T07:00:00.000Z",
+   "end": "2027-10-07T15:00:00.000Z",
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "Cape Town",
+   "address": "Dock Rd, Victoria & Alfred Waterfront, Cape Town, 8001",
+   "city": "Cape Town",
+   "area": "cape-town",
+   "lat": -33.9107029,
+   "lng": 18.4191167,
+   "price": null,
+   "organiser": null,
+   "sourceCategories": [
+    "Sales & Marketing",
+    "Business & Professional",
+    "Tradeshow, Consumer Show, or Expo",
+    "Marketing",
+    "Tech",
+    "Technology",
+    "Ai",
+    "Saas",
+    "Expo",
+    "Internet",
+    "Martech",
+    "Adtech",
+    "Capetown"
+   ],
+   "categories": [
+    "festivals"
+   ],
+   "score": 4,
+   "alsoOn": [],
+   "firstSeen": "2026-11-30T14:43:58.074Z"
   }
  ]
 }
