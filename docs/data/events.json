@@ -1,23 +1,23 @@
 {
- "generatedAt": "2026-12-03T03:19:25.930Z",
+ "generatedAt": "2026-12-04T04:54:01.071Z",
  "region": "Western Cape, South Africa",
  "sources": [
   {
    "id": "quicket",
    "name": "Quicket",
    "url": "https://www.quicket.co.za",
-   "fetched": 1329,
-   "kept": 154,
-   "ms": 35819,
+   "fetched": 1324,
+   "kept": 151,
+   "ms": 37034,
    "error": null
   },
   {
    "id": "webtickets",
    "name": "Webtickets",
    "url": "https://www.webtickets.co.za/v2/category.aspx?itemid=1605050915&city=western-cape&when=anytime",
-   "fetched": 19,
-   "kept": 17,
-   "ms": 11799,
+   "fetched": 20,
+   "kept": 18,
+   "ms": 11480,
    "error": null
   },
   {
@@ -26,16 +26,16 @@
    "url": "https://www.eventbrite.com/d/south-africa--cape-town/workshops--events/",
    "fetched": 0,
    "kept": 0,
-   "ms": 25340,
+   "ms": 25355,
    "error": null
   },
   {
    "id": "meetup",
    "name": "Meetup",
    "url": "https://www.meetup.com/find/?location=za--Cape%20Town&source=EVENTS",
-   "fetched": 97,
-   "kept": 4,
-   "ms": 26242,
+   "fetched": 101,
+   "kept": 5,
+   "ms": 26165,
    "error": null
   }
  ],
@@ -197,6 +197,37 @@
    "firstSeen": "2026-11-09T10:22:41.753Z"
   },
   {
+   "id": "quicket:402508",
+   "source": "quicket",
+   "sourceName": "Quicket",
+   "sourceId": "402508",
+   "title": "The Great Bust Exhibition by Barry Barichievy",
+   "description": "Join sculptor Barry Barichievy for The Great Bust Exhibition , showcasing a collection of 69 portrait busts featuring everyone from Amy Winehouse and Nick Cave to Nelson Mandela.\nAn exhibition of this scale only comes around every year or two, with each bust taking time t",
+   "url": "https://www.quicket.co.za/events/402508-the-great-bust-exhibition-by-barry-barichievy/",
+   "image": "https://images.quicket.co.za/1025202_247_247.png",
+   "start": "2026-12-03T15:00:00.000Z",
+   "end": "2026-12-06T19:00:00.000Z",
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "156 Kloof St",
+   "address": "156 Kloof Street, Gardens, 8001, Cape Town, Western Cape, South Africa",
+   "city": "Cape Town",
+   "area": "cape-town",
+   "lat": -33.93623,
+   "lng": 18.4048386,
+   "price": null,
+   "organiser": "Barry Barichievy pop bust collection",
+   "sourceCategories": [
+    "Arts & Culture"
+   ],
+   "categories": [
+    "exhibitions"
+   ],
+   "score": 5,
+   "alsoOn": [],
+   "firstSeen": "2026-11-09T10:31:44.896Z"
+  },
+  {
    "id": "webtickets:1517169433",
    "source": "webtickets",
    "sourceName": "Webtickets",
@@ -205,7 +236,7 @@
    "description": "The South African Museum, founded in 1825 and situated in the historic Company’s Gardens, has seen millions of visitors, attracted by the vast historical collection the museum has to offer, ranging from fossils to ancient insects and historical tools. A visit to this museum is not only culturally enriching, but the impressive natural collection will also ignite a spark of interest in learning more about the creatures with which we share our planet.\nPlease Note: Iziko Planetarium ticket purchase grants free access to the Iziko South African Museum\nPlease note: Winter Weekend Hours:\nSaturdays: 08h30 - 16h00\nLOADSHEDDING INFORMATION:\nclick here\nPlease be advised that Iziko SA museum is not…",
    "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1517169433",
    "image": "https://content.webtickets.co.za/Izikomuseum/panel_ISAM%20jpg_20230522_164638.jpg",
-   "start": "2026-12-02T22:00:00.000Z",
+   "start": "2026-12-03T22:00:00.000Z",
    "end": null,
    "allDay": true,
    "timezone": "Africa/Johannesburg",
@@ -242,7 +273,7 @@
    "description": "The Mother City’s premier public art museum, housing a vast and critically engaging collection of historical, modern and contemporary South African, African and international artworks. Selections from the Permanent Collection are rotated regularly to enable the museum to showcase a full programme of temporary exhibitions of paintings, works on paper, photography, sculpture, beadwork, textiles and architecture.\nSelections from the Permanent Collection regularly change to enable the museum to have a full programme of temporary exhibitions of paintings, works on paper, photography, sculpture, beadwork, textiles and architecture. These exhibitions provide insight into the extraordinary range of…",
    "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1527309559",
    "image": "https://content.webtickets.co.za/Izikomuseum/panel_ISANG%20jpg_20230522_163234.jpg",
-   "start": "2026-12-02T22:00:00.000Z",
+   "start": "2026-12-03T22:00:00.000Z",
    "end": null,
    "allDay": true,
    "timezone": "Africa/Johannesburg",
@@ -279,7 +310,7 @@
    "description": "As an institution committed to making a significant contribution to the development of contemporary art in Africa and its diaspora, Zeitz MOCAA features rotating temporary exhibitions and a dedicated space for its permanent Zeitz MOCAA Collection. The institution also supports educational, discursive and enrichment programmes related to its exhibitions as well as a Centre for Art Education and a project space for emerging artists.\nZeitz MOCAA is open Monday to Sunday from 10 am to 6 pm.\nAfrican Citizens can enjoy FREE entry on Africa Wednesdays, every week between 10 am to 1 pm, on presentation of a valid ID/Passport.",
    "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1467836816",
    "image": "https://content.webtickets.co.za/zeitzmocaa/panel_Zeitz_Exterior_13_cr%20Wianelle%20Briers_Belmond%20Southern%20Africa%20newsletter_20231129_124324.jpg",
-   "start": "2026-12-02T22:00:00.000Z",
+   "start": "2026-12-03T22:00:00.000Z",
    "end": null,
    "allDay": true,
    "timezone": "Africa/Johannesburg",
@@ -317,7 +348,7 @@
    "description": "The Iziko Bo-Kaap Museum is one of the earliest homes built in the Bo-Kaap area, dating back to the mid-18th century. The museum, situated in the historic area that became home to many Muslims and freed slaves after the abolition of slavery, showcases local Islamic culture and heritage. The house was declared a National Monument in 1965 and restored in the 1970s.\nPlease note: Winter Weekend Hours:\nSaturdays: 08h30 - 16h00\nLOADSHEDDING INFORMATION:\nclick here\nPlease be advised that the Iziko Bo-Kaap Museum is not operational during loadshedding.\nHOW TO SELF-RESCHEDULE TICKETS:\nClick here to view how to self-reschedule.\nFor Refunds, please email: refunds@webtickets.co.za",
    "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1527310112",
    "image": "https://content.webtickets.co.za/Izikomuseum/panel_Bokaap%20jpg_20230522_163643.jpg",
-   "start": "2026-12-02T22:00:00.000Z",
+   "start": "2026-12-03T22:00:00.000Z",
    "end": null,
    "allDay": true,
    "timezone": "Africa/Johannesburg",
@@ -346,6 +377,45 @@
    "firstSeen": "2026-11-09T10:31:44.896Z"
   },
   {
+   "id": "quicket:408992",
+   "source": "quicket",
+   "sourceName": "Quicket",
+   "sourceId": "408992",
+   "title": "Black Noise Film Festival",
+   "description": "Black Noise is an arts festival and Pan-African movement that builds solidarity against Afrophobia. The first day is called \"The stories we carry\" which includes a zine workshop and film festival. By facilitating conversa",
+   "url": "https://www.quicket.co.za/events/408992-black-noise-film-festival/",
+   "image": "https://images.quicket.co.za/1025957_247_247.png",
+   "start": "2026-12-04T07:00:00.000Z",
+   "end": null,
+   "allDay": false,
+   "dates": [
+    "2026-12-04T07:00:00.000Z",
+    "2026-12-04T08:30:00.000Z",
+    "2026-12-04T10:00:00.000Z",
+    "2026-12-04T11:30:00.000Z",
+    "2026-12-04T12:30:00.000Z"
+   ],
+   "timezone": "Africa/Johannesburg",
+   "venue": "Bertha House",
+   "address": "69 Main Road, Mowbray, 7700, Cape Town, Western Cape, South Africa",
+   "city": "Cape Town",
+   "area": "cape-town",
+   "lat": -33.947506,
+   "lng": 18.47063,
+   "price": null,
+   "organiser": "Girl is a Gun Productions",
+   "sourceCategories": [
+    "Arts & Culture"
+   ],
+   "categories": [
+    "festivals",
+    "paper"
+   ],
+   "score": 5.5,
+   "alsoOn": [],
+   "firstSeen": "2026-11-21T11:54:37.173Z"
+  },
+  {
    "id": "quicket:365064",
    "source": "quicket",
    "sourceName": "Quicket",
@@ -354,11 +424,10 @@
    "description": "District Six was named the Sixth Municipal District of Cape Town in 1867. It was established as a mixed community of freed slaves, merchants, artisans, labourers and immigrants,\nDistrict Six was a vibrant centre with close links to the city and the port. By the beginning of the t",
    "url": "https://www.quicket.co.za/events/365064-district-six-museum-december-2026-admission-tickets/",
    "image": "https://images.quicket.co.za/0893385_247_247.jpeg",
-   "start": "2026-12-03T07:00:00.000Z",
+   "start": "2026-12-04T07:00:00.000Z",
    "end": null,
    "allDay": false,
    "dates": [
-    "2026-12-03T07:00:00.000Z",
     "2026-12-04T07:00:00.000Z",
     "2026-12-05T07:00:00.000Z",
     "2026-12-07T07:00:00.000Z",
@@ -407,7 +476,7 @@
    "description": "Adventure seekers, curious explorers, families, and friends visit the Iziko Planetarium and Digital Dome – Cape Town - for an unforgettable experience!\nEmbark on a multi-sensory journey through the space, science, and the human body from the comfort of your seat. From galaxies to atoms, and even the human body — explore it all through immersive 360° digital projections.\nThe Iziko Planetarium and Digital Dome – Cape Town is the most advanced digital planetarium on the African continent.\nThis world-class facility enables virtual voyages of the universe, offering an immersive experience through animation and 360° cinema.\nThis world-class facility makes virtual voyages of the universe…",
    "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1527098177",
    "image": "https://content.webtickets.co.za/Izikomuseum/panel_Planetarium_Media%20Event%20jpg_20230522_164904.jpg",
-   "start": "2026-12-03T07:00:00.000Z",
+   "start": "2026-12-04T07:00:00.000Z",
    "end": null,
    "allDay": false,
    "timezone": "Africa/Johannesburg",
@@ -445,7 +514,7 @@
    "description": "The Huguenot Memorial Museum documents the gripping tale of the ruthless persecution of the Huguenots in France and the settlement of approximately three hundred of them at The Cape of Good hope in the late seventeeth century. Although they lost their language, the Huguenots made a larger contribution to the material and social development of the settlement at the Cape than the free burghers from the Dutch Republic or the German states.\nMondays – Saturdays: 09h00 - 17h00\nSundays: 09h00 – 17h00 (October – April)\nClosed Sundays: May - September\nPublic Holidays: 09h00 – 17h00\n(Closed on 1 January, Good Friday, 25 December)\n(Last ticket sale at 16h15)",
    "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1506927291",
    "image": "https://content.webtickets.co.za/HuguenotMuseum/panel_1-Main1.jpg",
-   "start": "2026-12-03T07:00:00.000Z",
+   "start": "2026-12-04T07:00:00.000Z",
    "end": null,
    "allDay": false,
    "timezone": "Africa/Johannesburg",
@@ -483,11 +552,10 @@
    "description": "The Museum of Dogs is dedicated to celebrating dogs and exploring their role in history as comforters, friends, and workers through captivating stories and interactive displays. Proudly based in Cape Town, we invite v",
    "url": "https://www.quicket.co.za/events/364591-museum-of-dogs-entry-tickets/",
    "image": "https://images.quicket.co.za/0916474_247_247.jpeg",
-   "start": "2026-12-03T08:00:00.000Z",
+   "start": "2026-12-04T08:00:00.000Z",
    "end": null,
    "allDay": false,
    "dates": [
-    "2026-12-03T08:00:00.000Z",
     "2026-12-04T08:00:00.000Z",
     "2026-12-05T08:00:00.000Z",
     "2026-12-06T08:00:00.000Z",
@@ -657,42 +725,6 @@
    "firstSeen": "2026-11-09T10:31:44.896Z"
   },
   {
-   "id": "quicket:406914",
-   "source": "quicket",
-   "sourceName": "Quicket",
-   "sourceId": "406914",
-   "title": "Coffee & Create: Community Craft Circle",
-   "description": "Join us for TLC Coffee & Create every Thursday , a weekly open studio session designed for artists, crafters, and creatives who want time, space, and community to work on their own projects.\nBring along your current work-in-progress — whether it’s painti",
-   "url": "https://www.quicket.co.za/events/406914-coffee-create-community-craft-circle/",
-   "image": "https://images.quicket.co.za/1017929_247_247.png",
-   "start": "2026-12-03T08:00:00.000Z",
-   "end": null,
-   "allDay": false,
-   "dates": [
-    "2026-12-03T08:00:00.000Z",
-    "2026-12-10T08:00:00.000Z",
-    "2026-12-17T08:00:00.000Z"
-   ],
-   "timezone": "Africa/Johannesburg",
-   "venue": "Canvas and Craft",
-   "address": "108 Raats Drive, Table View, 7441, Cape Town, Western Cape, South Africa",
-   "city": "Cape Town",
-   "area": "cape-town",
-   "lat": -33.8195763,
-   "lng": 18.5037365,
-   "price": null,
-   "organiser": "Canvas and Craft",
-   "sourceCategories": [
-    "Charity & Causes"
-   ],
-   "categories": [
-    "craft"
-   ],
-   "score": 4,
-   "alsoOn": [],
-   "firstSeen": "2026-11-09T10:22:41.753Z"
-  },
-  {
    "id": "webtickets:1606463354",
    "source": "webtickets",
    "sourceName": "Webtickets",
@@ -701,7 +733,7 @@
    "description": "Enjoy a relaxing picnic at Norval Foundation, surrounded by the beautiful Sculpture Garden. Your picnic ticket includes a specially prepared picnic box to enjoy in the gardens, making it the perfect addition to your visit.Please note that wine and other beverages are not included and can be purchased separately. Kindly check your ticket options for the applicable garden or museum admission.\nPicnic Hours are between 10:00 - 16:00pm Wednesday - Saturday\nSunday - Public holiday 10:00 - 15:00",
    "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1606463354",
    "image": "https://content.webtickets.co.za/NorvalFoundation/panel_d2a368a30950462ab00dd3c1508ead01.jpg",
-   "start": "2026-12-03T08:00:00.000Z",
+   "start": "2026-12-04T08:00:00.000Z",
    "end": null,
    "allDay": false,
    "timezone": "Africa/Johannesburg",
@@ -731,6 +763,38 @@
    "firstSeen": "2026-11-19T12:20:29.508Z"
   },
   {
+   "id": "quicket:407956",
+   "source": "quicket",
+   "sourceName": "Quicket",
+   "sourceId": "407956",
+   "title": "Paint Your Own Christmas Tree Ornaments",
+   "description": "Merry Christmas! Get into the festive spirit at Peppermint Pottery and paint three of our cutest ceramic Christmas trees to hang on your own tree.\nPick your colours, add your own patterns and sparkle, and we'll take care of the glazing and firing. Pottery lasts forever, so these",
+   "url": "https://www.quicket.co.za/events/407956-paint-your-own-christmas-tree-ornaments/",
+   "image": "https://images.quicket.co.za/1021639_247_247.png",
+   "start": "2026-12-04T09:00:00.000Z",
+   "end": "2026-12-04T11:00:00.000Z",
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "Peppermint Pottery",
+   "address": "Harbour Road 31, 7195, Kleinmond, Western Cape, South Africa",
+   "city": "Kleinmond",
+   "area": "western-cape",
+   "lat": -34.3438034,
+   "lng": 19.0132542,
+   "price": null,
+   "organiser": "Peppermint Pottery Studios",
+   "sourceCategories": [
+    "Hobbies & Interests"
+   ],
+   "categories": [
+    "pottery",
+    "painting"
+   ],
+   "score": 6.5,
+   "alsoOn": [],
+   "firstSeen": "2026-11-10T11:57:11.406Z"
+  },
+  {
    "id": "quicket:359091",
    "source": "quicket",
    "sourceName": "Quicket",
@@ -739,11 +803,10 @@
    "description": "Step into the world of Brush & Brew at Life Is Good Café — where art, connection, and flavour meet under one roof in the heart of Woodstock.\nThis is more than a paint session. It’s a curated creative escape designed for those who want to slow down, sip intentionally, and redi",
    "url": "https://www.quicket.co.za/events/359091-brush-brew-sip-paint-experience-at-life-is-good-caf-woodstock-cape-town/",
    "image": "https://images.quicket.co.za/0879028_247_247.jpeg",
-   "start": "2026-12-03T09:00:00.000Z",
+   "start": "2026-12-04T09:00:00.000Z",
    "end": null,
    "allDay": false,
    "dates": [
-    "2026-12-03T09:00:00.000Z",
     "2026-12-04T09:00:00.000Z",
     "2026-12-05T09:00:00.000Z",
     "2026-12-06T09:00:00.000Z",
@@ -974,239 +1037,6 @@
    "firstSeen": "2026-11-09T10:22:41.753Z"
   },
   {
-   "id": "quicket:402508",
-   "source": "quicket",
-   "sourceName": "Quicket",
-   "sourceId": "402508",
-   "title": "The Great Bust Exhibition by Barry Barichievy",
-   "description": "Join sculptor Barry Barichievy for The Great Bust Exhibition , showcasing a collection of 69 portrait busts featuring everyone from Amy Winehouse and Nick Cave to Nelson Mandela.\nAn exhibition of this scale only comes around every year or two, with each bust taking time t",
-   "url": "https://www.quicket.co.za/events/402508-the-great-bust-exhibition-by-barry-barichievy/",
-   "image": "https://images.quicket.co.za/1025202_247_247.png",
-   "start": "2026-12-03T15:00:00.000Z",
-   "end": "2026-12-06T19:00:00.000Z",
-   "allDay": false,
-   "timezone": "Africa/Johannesburg",
-   "venue": "156 Kloof St",
-   "address": "156 Kloof Street, Gardens, 8001, Cape Town, Western Cape, South Africa",
-   "city": "Cape Town",
-   "area": "cape-town",
-   "lat": -33.93623,
-   "lng": 18.4048386,
-   "price": null,
-   "organiser": "Barry Barichievy pop bust collection",
-   "sourceCategories": [
-    "Arts & Culture"
-   ],
-   "categories": [
-    "exhibitions"
-   ],
-   "score": 5,
-   "alsoOn": [],
-   "firstSeen": "2026-11-09T10:31:44.896Z"
-  },
-  {
-   "id": "quicket:402014",
-   "source": "quicket",
-   "sourceName": "Quicket",
-   "sourceId": "402014",
-   "title": "Blind Tasting: Bertha & Beyerskloof",
-   "description": "Bertha & BEYERSKLOOF\nTwo Hands. Two Visions. One Goal.\nWe’re ending the year with a Blind at Bertha tasting that’s a little different.\nThis time, we’re putting the winemakers in the spotlight: Bertha’s own Bennie Booysen goes head-to-head wi",
-   "url": "https://www.quicket.co.za/events/402014-blind-tasting-bertha-beyerskloof/",
-   "image": "https://images.quicket.co.za/1002038_247_247.png",
-   "start": "2026-12-03T16:00:00.000Z",
-   "end": "2026-12-03T17:00:00.000Z",
-   "allDay": false,
-   "timezone": "Africa/Johannesburg",
-   "venue": "Bertha Wine Bar",
-   "address": "Church Street 43, Stellenbosch, 7600, Stellenbosch, Western Cape, South Africa",
-   "city": "Stellenbosch",
-   "area": "winelands",
-   "lat": -33.9378853,
-   "lng": 18.8632355,
-   "price": null,
-   "organiser": "Bertha Wine Bar",
-   "sourceCategories": [
-    "Food & Drink"
-   ],
-   "categories": [
-    "tastings"
-   ],
-   "score": 6,
-   "alsoOn": [],
-   "firstSeen": "2026-11-09T10:31:44.896Z"
-  },
-  {
-   "id": "quicket:409053",
-   "source": "quicket",
-   "sourceName": "Quicket",
-   "sourceId": "409053",
-   "title": "The Blueprint Initiative: Echoes of the Plain (Walkabout)",
-   "description": "Join Our Cape Town Heritage on 3 December 2026 at 6pm for an informative and interactive First Thursdays opening exploring Echoes of the Plain at The Desmond Tutu and Leah Foundation, an exhibition featuring the wo",
-   "url": "https://www.quicket.co.za/events/409053-the-blueprint-initiative-echoes-of-the-plain-walkabout/",
-   "image": "https://images.quicket.co.za/1024372_247_247.jpeg",
-   "start": "2026-12-03T16:00:00.000Z",
-   "end": "2026-12-03T18:00:00.000Z",
-   "allDay": false,
-   "timezone": "Africa/Johannesburg",
-   "venue": "Desmond and Leah Tutu Legacy Foundation",
-   "address": "Buitenkant Street, District Six, 8001, Cape Town, Western Cape, South Africa",
-   "city": "Cape Town",
-   "area": "cape-town",
-   "lat": -33.9268,
-   "lng": 18.42479,
-   "price": null,
-   "organiser": "Our Cape Town Heritage NPO",
-   "sourceCategories": [
-    "Arts & Culture"
-   ],
-   "categories": [
-    "exhibitions"
-   ],
-   "score": 6,
-   "alsoOn": [],
-   "firstSeen": "2026-11-18T12:29:31.605Z"
-  },
-  {
-   "id": "quicket:409697",
-   "source": "quicket",
-   "sourceName": "Quicket",
-   "sourceId": "409697",
-   "title": "First Thursday",
-   "description": "This is the LAST FIRST THURSDAY at 80 Hout Street\nWe are closing our doors on 19 December and we want to go out with a big ol' bang! So we have decided to put on a show... the only problem? We don't have a script... or a story... or a cast... or a idea...\nThats",
-   "url": "https://www.quicket.co.za/events/409697-first-thursday/",
-   "image": "https://images.quicket.co.za/1026128_247_247.jpeg",
-   "start": "2026-12-03T16:00:00.000Z",
-   "end": "2026-12-03T20:00:00.000Z",
-   "allDay": false,
-   "timezone": "Africa/Johannesburg",
-   "venue": "The Outlore Base",
-   "address": "Hout Street 80, Cape Town City Centre, 8000, Cape Town, Western Cape, South Africa",
-   "city": "Cape Town",
-   "area": "cape-town",
-   "lat": -33.920784,
-   "lng": 18.4193287,
-   "price": null,
-   "organiser": "The Outlore Base",
-   "sourceCategories": [
-    "Arts & Culture"
-   ],
-   "categories": [
-    "exhibitions"
-   ],
-   "score": 5,
-   "alsoOn": [
-    {
-     "source": "quicket",
-     "sourceName": "Quicket",
-     "url": "https://www.quicket.co.za/events/383049-first-thursday/"
-    }
-   ],
-   "firstSeen": "2026-11-21T11:54:37.173Z"
-  },
-  {
-   "id": "quicket:394208",
-   "source": "quicket",
-   "sourceName": "Quicket",
-   "sourceId": "394208",
-   "title": "Kersie Kreatief Art Exhibition",
-   "description": "After the success of our 2025 launch, we are delighted to present the second annual Cherry Creative Art Exhibition, in association with the Ceres Cherry Fest.\nJoin us for an evening celebrating local art and culture, featuring an exhibition of works by local artists, a curated wi",
-   "url": "https://www.quicket.co.za/events/394208-kersie-kreatief-art-exhibition/",
-   "image": "https://images.quicket.co.za/0982602_247_247.png",
-   "start": "2026-12-03T16:30:00.000Z",
-   "end": "2026-12-03T21:58:00.000Z",
-   "allDay": false,
-   "timezone": "Africa/Johannesburg",
-   "venue": "Ceres Golf Club",
-   "address": "Bergsig Street, 6835, Ceres, Western Cape, South Africa",
-   "city": "Ceres",
-   "area": "winelands",
-   "lat": -33.37581,
-   "lng": 19.30327,
-   "price": null,
-   "organiser": "YesAnd Creative Studio",
-   "sourceCategories": [
-    "Arts & Culture"
-   ],
-   "categories": [
-    "exhibitions",
-    "festivals"
-   ],
-   "score": 6.5,
-   "alsoOn": [],
-   "firstSeen": "2026-11-09T10:31:44.896Z"
-  },
-  {
-   "id": "quicket:408992",
-   "source": "quicket",
-   "sourceName": "Quicket",
-   "sourceId": "408992",
-   "title": "Black Noise Film Festival",
-   "description": "Black Noise is an arts festival and Pan-African movement that builds solidarity against Afrophobia. The first day is called \"The stories we carry\" which includes a zine workshop and film festival. By facilitating conversa",
-   "url": "https://www.quicket.co.za/events/408992-black-noise-film-festival/",
-   "image": "https://images.quicket.co.za/1025957_247_247.png",
-   "start": "2026-12-04T07:00:00.000Z",
-   "end": null,
-   "allDay": false,
-   "dates": [
-    "2026-12-04T07:00:00.000Z",
-    "2026-12-04T08:30:00.000Z",
-    "2026-12-04T10:00:00.000Z",
-    "2026-12-04T11:30:00.000Z",
-    "2026-12-04T12:30:00.000Z"
-   ],
-   "timezone": "Africa/Johannesburg",
-   "venue": "Bertha House",
-   "address": "69 Main Road, Mowbray, 7700, Cape Town, Western Cape, South Africa",
-   "city": "Cape Town",
-   "area": "cape-town",
-   "lat": -33.947506,
-   "lng": 18.47063,
-   "price": null,
-   "organiser": "Girl is a Gun Productions",
-   "sourceCategories": [
-    "Arts & Culture"
-   ],
-   "categories": [
-    "festivals",
-    "paper"
-   ],
-   "score": 5.5,
-   "alsoOn": [],
-   "firstSeen": "2026-11-21T11:54:37.173Z"
-  },
-  {
-   "id": "quicket:407956",
-   "source": "quicket",
-   "sourceName": "Quicket",
-   "sourceId": "407956",
-   "title": "Paint Your Own Christmas Tree Ornaments",
-   "description": "Merry Christmas! Get into the festive spirit at Peppermint Pottery and paint three of our cutest ceramic Christmas trees to hang on your own tree.\nPick your colours, add your own patterns and sparkle, and we'll take care of the glazing and firing. Pottery lasts forever, so these",
-   "url": "https://www.quicket.co.za/events/407956-paint-your-own-christmas-tree-ornaments/",
-   "image": "https://images.quicket.co.za/1021639_247_247.png",
-   "start": "2026-12-04T09:00:00.000Z",
-   "end": "2026-12-04T11:00:00.000Z",
-   "allDay": false,
-   "timezone": "Africa/Johannesburg",
-   "venue": "Peppermint Pottery",
-   "address": "Harbour Road 31, 7195, Kleinmond, Western Cape, South Africa",
-   "city": "Kleinmond",
-   "area": "western-cape",
-   "lat": -34.3438034,
-   "lng": 19.0132542,
-   "price": null,
-   "organiser": "Peppermint Pottery Studios",
-   "sourceCategories": [
-    "Hobbies & Interests"
-   ],
-   "categories": [
-    "pottery",
-    "painting"
-   ],
-   "score": 6.5,
-   "alsoOn": [],
-   "firstSeen": "2026-11-10T11:57:11.406Z"
-  },
-  {
    "id": "meetup:317426527",
    "source": "meetup",
    "sourceName": "Meetup",
@@ -1272,37 +1102,6 @@
    "firstSeen": "2026-11-09T10:31:44.896Z"
   },
   {
-   "id": "quicket:407093",
-   "source": "quicket",
-   "sourceName": "Quicket",
-   "sourceId": "407093",
-   "title": "Carols by Candlelight",
-   "description": "Westcott Primary School's Choir\npresents\nCarols by Candlelight\nfeaturing the <strong class=\"ql-siz",
-   "url": "https://www.quicket.co.za/events/407093-carols-by-candlelight/",
-   "image": "https://images.quicket.co.za/Q2_247_247.jpg",
-   "start": "2026-12-04T16:30:00.000Z",
-   "end": "2026-12-04T18:00:00.000Z",
-   "allDay": false,
-   "timezone": "Africa/Johannesburg",
-   "venue": "Westcott Primary School",
-   "address": "Myburgh Road, Diep River, 7800, Cape Town, Western Cape, South Africa",
-   "city": "Cape Town",
-   "area": "cape-town",
-   "lat": -34.0360031,
-   "lng": 18.4619923,
-   "price": null,
-   "organiser": "Westcott Primary School",
-   "sourceCategories": [
-    "Music"
-   ],
-   "categories": [
-    "festivals"
-   ],
-   "score": 4,
-   "alsoOn": [],
-   "firstSeen": "2026-12-01T22:05:13.466Z"
-  },
-  {
    "id": "quicket:401225",
    "source": "quicket",
    "sourceName": "Quicket",
@@ -1330,6 +1129,37 @@
     "festivals"
    ],
    "score": 3,
+   "alsoOn": [],
+   "firstSeen": "2026-12-01T22:05:13.466Z"
+  },
+  {
+   "id": "quicket:407093",
+   "source": "quicket",
+   "sourceName": "Quicket",
+   "sourceId": "407093",
+   "title": "Carols by Candlelight",
+   "description": "Westcott Primary School's Choir\npresents\nCarols by Candlelight\nfeaturing the <strong class=\"ql-siz",
+   "url": "https://www.quicket.co.za/events/407093-carols-by-candlelight/",
+   "image": "https://images.quicket.co.za/Q2_247_247.jpg",
+   "start": "2026-12-04T16:30:00.000Z",
+   "end": "2026-12-04T18:00:00.000Z",
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "Westcott Primary School",
+   "address": "Myburgh Road, Diep River, 7800, Cape Town, Western Cape, South Africa",
+   "city": "Cape Town",
+   "area": "cape-town",
+   "lat": -34.0360031,
+   "lng": 18.4619923,
+   "price": null,
+   "organiser": "Westcott Primary School",
+   "sourceCategories": [
+    "Music"
+   ],
+   "categories": [
+    "festivals"
+   ],
+   "score": 4,
    "alsoOn": [],
    "firstSeen": "2026-12-01T22:05:13.466Z"
   },
@@ -2019,7 +1849,7 @@
    "title": "Beginner Crochet Workshop",
    "description": "Beginners Crochet Classes – Create, Learn & Be Creative!\nHave you always wanted to learn how to crochet? Or are you looking for a fun, creative activity where you can learn a new skill and make something beautiful?\nJoin Farashat Skills Academy for our exciting B",
    "url": "https://www.quicket.co.za/events/411316-beginner-crochet-workshop/",
-   "image": "https://images.quicket.co.za/1032022_247_247.png",
+   "image": "https://images.quicket.co.za/1032783_247_247.png",
    "start": "2026-12-05T12:00:00.000Z",
    "end": "2026-12-05T14:00:00.000Z",
    "allDay": false,
@@ -2697,6 +2527,42 @@
    "firstSeen": "2026-11-14T11:05:50.835Z"
   },
   {
+   "id": "webtickets:1609074483",
+   "source": "webtickets",
+   "sourceName": "Webtickets",
+   "sourceId": "1609074483",
+   "title": "Simon's Town Heritage Tour",
+   "description": "An easy 3-hour half-day excursion featuring scenic mountain pass drives, historic coastal walks down the Historical Mile, and a guided visit inside Africa's only submarine museum.\nThe itinerary features hand-picked destinations:\n-Red Hill Viewpoint & SCALA Battery: A drive up Red Hill Pass (M66) stopping at the SCALA 9.2'' Battery, a coastal fortification.\n-Simon’s Town Historical Mile: A guided walk uncovering the area's naval past, Dutch and British military history, and local lore.\n-Assegaai Submarine Museum: A walk-through inside a former active hunter-killer warship and clandestine operations vessel.",
+   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1609074483",
+   "image": "https://content.webtickets.co.za/IXploreTours/panel_9185ee99bfcd4920b7d83ab1eac592c3.png",
+   "start": "2026-12-06T08:00:00.000Z",
+   "end": null,
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "Red Hill View Point",
+   "address": "Red Hill View Point",
+   "city": null,
+   "area": "cape-town",
+   "lat": -34.1802048,
+   "lng": 18.4176966,
+   "price": {
+    "text": "R980",
+    "amount": 980,
+    "currency": "ZAR",
+    "free": false
+   },
+   "organiser": "IXploreTours",
+   "sourceCategories": [
+    "Tourism & Attractions"
+   ],
+   "categories": [
+    "exhibitions"
+   ],
+   "score": 4,
+   "alsoOn": [],
+   "firstSeen": "2026-12-04T04:54:01.071Z"
+  },
+  {
    "id": "quicket:404861",
    "source": "quicket",
    "sourceName": "Quicket",
@@ -2977,6 +2843,35 @@
    "firstSeen": "2026-12-03T03:19:25.930Z"
   },
   {
+   "id": "meetup:317686331",
+   "source": "meetup",
+   "sourceName": "Meetup",
+   "sourceId": "317686331",
+   "title": "Market Meet-up 🌯🍷",
+   "description": "Let’s get together for an evening of good food, great conversations and community! 🌮🍜🍔\nWe’ll spend the evening exploring a vibrant local food market, sampling different bites, grabbing a drink and enjoying the atmosphere together.\nWhether you’re coming to try something new, catch up with familiar faces or meet new people, it’s a relaxed way to spend an evening with the Bumbuntu community. ☺️\n\n\\* To join this you need to be a member of our community. As a member, you'll have access to our community platform, where you can find all the details about our meet-ups. We host 4-7 events each week, including hikes, music nights, coworking days, beach get-togethers, dinners, and much more!\n**Join…",
+   "url": "https://www.meetup.com/bumbuntu-capetown-community/events/317686331/",
+   "image": "https://secure.meetupstatic.com/photos/event/b/b/e/8/highres_536568104.jpeg",
+   "start": "2026-12-09T16:00:00.000Z",
+   "end": null,
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "Cape Town",
+   "address": "Cape Town, South Africa, Cape Town",
+   "city": "Cape Town",
+   "area": "cape-town",
+   "lat": null,
+   "lng": null,
+   "price": null,
+   "organiser": "Cape Town Community for connection, adventure and fun",
+   "sourceCategories": [],
+   "categories": [
+    "festivals"
+   ],
+   "score": 3,
+   "alsoOn": [],
+   "firstSeen": "2026-12-04T04:54:01.071Z"
+  },
+  {
    "id": "quicket:396613",
    "source": "quicket",
    "sourceName": "Quicket",
@@ -3004,6 +2899,41 @@
     "floral"
    ],
    "score": 7,
+   "alsoOn": [],
+   "firstSeen": "2026-11-09T10:22:41.753Z"
+  },
+  {
+   "id": "quicket:406914",
+   "source": "quicket",
+   "sourceName": "Quicket",
+   "sourceId": "406914",
+   "title": "Coffee & Create: Community Craft Circle",
+   "description": "Join us for TLC Coffee & Create every Thursday , a weekly open studio session designed for artists, crafters, and creatives who want time, space, and community to work on their own projects.\nBring along your current work-in-progress — whether it’s painti",
+   "url": "https://www.quicket.co.za/events/406914-coffee-create-community-craft-circle/",
+   "image": "https://images.quicket.co.za/1017929_247_247.png",
+   "start": "2026-12-10T08:00:00.000Z",
+   "end": null,
+   "allDay": false,
+   "dates": [
+    "2026-12-10T08:00:00.000Z",
+    "2026-12-17T08:00:00.000Z"
+   ],
+   "timezone": "Africa/Johannesburg",
+   "venue": "Canvas and Craft",
+   "address": "108 Raats Drive, Table View, 7441, Cape Town, Western Cape, South Africa",
+   "city": "Cape Town",
+   "area": "cape-town",
+   "lat": -33.8195763,
+   "lng": 18.5037365,
+   "price": null,
+   "organiser": "Canvas and Craft",
+   "sourceCategories": [
+    "Charity & Causes"
+   ],
+   "categories": [
+    "craft"
+   ],
+   "score": 4,
    "alsoOn": [],
    "firstSeen": "2026-11-09T10:22:41.753Z"
   },
@@ -3424,6 +3354,37 @@
    "score": 9.5,
    "alsoOn": [],
    "firstSeen": "2026-12-03T03:19:25.930Z"
+  },
+  {
+   "id": "quicket:393087",
+   "source": "quicket",
+   "sourceName": "Quicket",
+   "sourceId": "393087",
+   "title": "Coastal Foraging Experience",
+   "description": "This experience will introduce you to some of our local edible seaweeds, molluscs and wild plants. You will be taken to local rock pools in Scarborough where you will learn about sustainable harvesting techniques as well as enjoying the scenic coastal views. Our foraging events include a deliciou",
+   "url": "https://www.quicket.co.za/events/393087-coastal-foraging-experience/",
+   "image": "https://images.quicket.co.za/1032486_247_247.png",
+   "start": "2026-12-12T08:00:00.000Z",
+   "end": "2026-12-12T12:00:00.000Z",
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "Scarborough Beach",
+   "address": "Camel Rock Road, Scarborough, 7975, Cape Town, Western Cape, South Africa",
+   "city": "Cape Town",
+   "area": "cape-town",
+   "lat": -34.1995926,
+   "lng": 18.371973,
+   "price": null,
+   "organiser": "REWILD Experiences",
+   "sourceCategories": [
+    "Food & Drink"
+   ],
+   "categories": [
+    "floral"
+   ],
+   "score": 7,
+   "alsoOn": [],
+   "firstSeen": "2026-12-04T04:54:01.071Z"
   },
   {
    "id": "quicket:383816",
@@ -5987,6 +5948,38 @@
    "score": 7,
    "alsoOn": [],
    "firstSeen": "2026-11-09T10:22:41.753Z"
+  },
+  {
+   "id": "quicket:404717",
+   "source": "quicket",
+   "sourceName": "Quicket",
+   "sourceId": "404717",
+   "title": "Pressed Flower Vision Board Session",
+   "description": "Join us for a relaxed, creative morning of pressed flowers, mixed media and vision boarding - a chance to slow down, get playful and set an intention for the season ahead.\nTogether, we'll c",
+   "url": "https://www.quicket.co.za/events/404717-pressed-flower-vision-board-session/",
+   "image": "https://images.quicket.co.za/1032520_247_247.jpeg",
+   "start": "2027-02-06T08:00:00.000Z",
+   "end": "2027-02-06T10:30:00.000Z",
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "Soil for Life",
+   "address": "Brounger Road, Sillery, 7806, Cape Town, Western Cape, South Africa",
+   "city": "Cape Town",
+   "area": "cape-town",
+   "lat": -34.0288963,
+   "lng": 18.4367352,
+   "price": null,
+   "organiser": "LOULOU Flower Studio",
+   "sourceCategories": [
+    "Arts & Culture"
+   ],
+   "categories": [
+    "floral",
+    "wellness"
+   ],
+   "score": 10,
+   "alsoOn": [],
+   "firstSeen": "2026-12-04T04:54:01.071Z"
   },
   {
    "id": "quicket:396705",
