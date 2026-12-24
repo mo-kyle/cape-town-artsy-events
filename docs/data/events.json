@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-23T11:03:23.985Z",
+ "generatedAt": "2026-12-24T11:04:51.270Z",
  "region": "Western Cape, South Africa",
  "sources": [
   {
    "id": "quicket",
    "name": "Quicket",
    "url": "https://www.quicket.co.za",
-   "fetched": 876,
+   "fetched": 866,
    "kept": 92,
-   "ms": 22725,
+   "ms": 20454,
    "error": null
   },
   {
@@ -17,25 +17,25 @@
    "url": "https://www.webtickets.co.za/v2/category.aspx?itemid=1605050915&city=western-cape&when=anytime",
    "fetched": 13,
    "kept": 11,
-   "ms": 12556,
+   "ms": 12360,
    "error": null
   },
   {
    "id": "eventbrite",
    "name": "Eventbrite",
    "url": "https://www.eventbrite.com/d/south-africa--cape-town/workshops--events/",
-   "fetched": 0,
-   "kept": 0,
-   "ms": 25349,
+   "fetched": 20,
+   "kept": 4,
+   "ms": 54359,
    "error": null
   },
   {
    "id": "meetup",
    "name": "Meetup",
    "url": "https://www.meetup.com/find/?location=za--Cape%20Town&source=EVENTS",
-   "fetched": 76,
+   "fetched": 70,
    "kept": 2,
-   "ms": 26364,
+   "ms": 24762,
    "error": null
   }
  ],
@@ -125,7 +125,7 @@
    "label": "Rest of Western Cape"
   }
  ],
- "count": 105,
+ "count": 107,
  "events": [
   {
    "id": "webtickets:1600185548",
@@ -174,7 +174,7 @@
    "description": "The Mother City’s premier public art museum, housing a vast and critically engaging collection of historical, modern and contemporary South African, African and international artworks. Selections from the Permanent Collection are rotated regularly to enable the museum to showcase a full programme of temporary exhibitions of paintings, works on paper, photography, sculpture, beadwork, textiles and architecture.\nSelections from the Permanent Collection regularly change to enable the museum to have a full programme of temporary exhibitions of paintings, works on paper, photography, sculpture, beadwork, textiles and architecture. These exhibitions provide insight into the extraordinary range of…",
    "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1527309559",
    "image": "https://content.webtickets.co.za/Izikomuseum/panel_ISANG%20jpg_20230522_163234.jpg",
-   "start": "2026-12-22T22:00:00.000Z",
+   "start": "2026-12-23T22:00:00.000Z",
    "end": null,
    "allDay": true,
    "timezone": "Africa/Johannesburg",
@@ -211,7 +211,7 @@
    "description": "The South African Museum, founded in 1825 and situated in the historic Company’s Gardens, has seen millions of visitors, attracted by the vast historical collection the museum has to offer, ranging from fossils to ancient insects and historical tools. A visit to this museum is not only culturally enriching, but the impressive natural collection will also ignite a spark of interest in learning more about the creatures with which we share our planet.\nPlease Note: Iziko Planetarium ticket purchase grants free access to the Iziko South African Museum\nPlease note: Winter Weekend Hours:\nSaturdays: 08h30 - 16h00\nLOADSHEDDING INFORMATION:\nclick here\nPlease be advised that Iziko SA museum is not…",
    "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1517169433",
    "image": "https://content.webtickets.co.za/Izikomuseum/panel_ISAM%20jpg_20230522_164638.jpg",
-   "start": "2026-12-22T22:00:00.000Z",
+   "start": "2026-12-23T22:00:00.000Z",
    "end": null,
    "allDay": true,
    "timezone": "Africa/Johannesburg",
@@ -248,7 +248,7 @@
    "description": "As an institution committed to making a significant contribution to the development of contemporary art in Africa and its diaspora, Zeitz MOCAA features rotating temporary exhibitions and a dedicated space for its permanent Zeitz MOCAA Collection. The institution also supports educational, discursive and enrichment programmes related to its exhibitions as well as a Centre for Art Education and a project space for emerging artists.\nZeitz MOCAA is open Monday to Sunday from 10 am to 6 pm.\nAfrican Citizens can enjoy FREE entry on Africa Wednesdays, every week between 10 am to 1 pm, on presentation of a valid ID/Passport.",
    "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1467836816",
    "image": "https://content.webtickets.co.za/zeitzmocaa/panel_Zeitz_Exterior_13_cr%20Wianelle%20Briers_Belmond%20Southern%20Africa%20newsletter_20231129_124324.jpg",
-   "start": "2026-12-22T22:00:00.000Z",
+   "start": "2026-12-23T22:00:00.000Z",
    "end": null,
    "allDay": true,
    "timezone": "Africa/Johannesburg",
@@ -286,7 +286,7 @@
    "description": "The Iziko Bo-Kaap Museum is one of the earliest homes built in the Bo-Kaap area, dating back to the mid-18th century. The museum, situated in the historic area that became home to many Muslims and freed slaves after the abolition of slavery, showcases local Islamic culture and heritage. The house was declared a National Monument in 1965 and restored in the 1970s.\nPlease note: Winter Weekend Hours:\nSaturdays: 08h30 - 16h00\nLOADSHEDDING INFORMATION:\nclick here\nPlease be advised that the Iziko Bo-Kaap Museum is not operational during loadshedding.\nHOW TO SELF-RESCHEDULE TICKETS:\nClick here to view how to self-reschedule.\nFor Refunds, please email: refunds@webtickets.co.za",
    "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1527310112",
    "image": "https://content.webtickets.co.za/Izikomuseum/panel_Bokaap%20jpg_20230522_163643.jpg",
-   "start": "2026-12-22T22:00:00.000Z",
+   "start": "2026-12-23T22:00:00.000Z",
    "end": null,
    "allDay": true,
    "timezone": "Africa/Johannesburg",
@@ -323,7 +323,7 @@
    "description": "The Huguenot Memorial Museum documents the gripping tale of the ruthless persecution of the Huguenots in France and the settlement of approximately three hundred of them at The Cape of Good hope in the late seventeeth century. Although they lost their language, the Huguenots made a larger contribution to the material and social development of the settlement at the Cape than the free burghers from the Dutch Republic or the German states.\nMondays – Saturdays: 09h00 - 17h00\nSundays: 09h00 – 17h00 (October – April)\nClosed Sundays: May - September\nPublic Holidays: 09h00 – 17h00\n(Closed on 1 January, Good Friday, 25 December)\n(Last ticket sale at 16h15)",
    "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1506927291",
    "image": "https://content.webtickets.co.za/HuguenotMuseum/panel_1-Main1.jpg",
-   "start": "2026-12-23T07:00:00.000Z",
+   "start": "2026-12-24T07:00:00.000Z",
    "end": null,
    "allDay": false,
    "timezone": "Africa/Johannesburg",
@@ -353,43 +353,6 @@
    "firstSeen": "2026-11-09T10:31:44.896Z"
   },
   {
-   "id": "webtickets:1561334797",
-   "source": "webtickets",
-   "sourceName": "Webtickets",
-   "sourceId": "1561334797",
-   "title": "Turkish Mosaic Lamp Workshop",
-   "description": "Turkish Mosaic Lamp Workshops: Create, Connect, and Shine!\nUnleash your creativity and experience the magic of Turkish mosaic art!\nOur Mosaic Lamp Workshops offer a unique, hands-on opportunity to craft your very own stunning mosaic lamp. Perfect for all skill levels, these workshops combine art, culture, and fun in a warm and welcoming environment.\n-Design and assemble a stunning lamp , guided by skilled instructors.\n-Ideal for team-building, celebrations, or a fun day out.\nCandle Holder R500\nMini Table Lamp R950\nTable Lamp R1250\nSwan Lamp R1650\nAladdin Lamp R1750\nMini Moon Lamp R1850\nMoon Lamp R2050\nAll Lamp options Click here to see the lamp options",
-   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1561334797",
-   "image": "https://content.webtickets.co.za/TurquoiseHarmonyInstitute/panel_mosiactq_20250106_140621.jpg",
-   "start": "2026-12-23T08:00:00.000Z",
-   "end": null,
-   "allDay": false,
-   "timezone": "Africa/Johannesburg",
-   "venue": "Johannesburg, Prison Break Market",
-   "address": "Johannesburg, Prison Break Market",
-   "city": null,
-   "area": "western-cape",
-   "lat": null,
-   "lng": null,
-   "price": {
-    "text": "R750 – R2250",
-    "amount": 750,
-    "currency": "ZAR",
-    "free": false
-   },
-   "organiser": "TurquoiseHarmonyInstitute",
-   "sourceCategories": [
-    "Art, Design, Literature",
-    "Workshops & Classes"
-   ],
-   "categories": [
-    "craft"
-   ],
-   "score": 6.5,
-   "alsoOn": [],
-   "firstSeen": "2026-12-08T15:01:35.601Z"
-  },
-  {
    "id": "webtickets:1606463354",
    "source": "webtickets",
    "sourceName": "Webtickets",
@@ -398,7 +361,7 @@
    "description": "Enjoy a relaxing picnic at Norval Foundation, surrounded by the beautiful Sculpture Garden. Your picnic ticket includes a specially prepared picnic box to enjoy in the gardens, making it the perfect addition to your visit.Please note that wine and other beverages are not included and can be purchased separately. Kindly check your ticket options for the applicable garden or museum admission.\nPicnic Hours are between 10:00 - 16:00pm Wednesday - Saturday\nSunday - Public holiday 10:00 - 15:00",
    "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1606463354",
    "image": "https://content.webtickets.co.za/NorvalFoundation/panel_d2a368a30950462ab00dd3c1508ead01.jpg",
-   "start": "2026-12-23T08:00:00.000Z",
+   "start": "2026-12-24T08:00:00.000Z",
    "end": null,
    "allDay": false,
    "timezone": "Africa/Johannesburg",
@@ -436,7 +399,7 @@
    "description": "Adventure seekers, curious explorers, families, and friends visit the Iziko Planetarium and Digital Dome – Cape Town - for an unforgettable experience!\nEmbark on a multi-sensory journey through the space, science, and the human body from the comfort of your seat. From galaxies to atoms, and even the human body — explore it all through immersive 360° digital projections.\nThe Iziko Planetarium and Digital Dome – Cape Town is the most advanced digital planetarium on the African continent.\nThis world-class facility enables virtual voyages of the universe, offering an immersive experience through animation and 360° cinema.\nThis world-class facility makes virtual voyages of the universe…",
    "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1527098177",
    "image": "https://content.webtickets.co.za/Izikomuseum/panel_Planetarium_Media%20Event%20jpg_20230522_164904.jpg",
-   "start": "2026-12-23T08:30:00.000Z",
+   "start": "2026-12-24T08:30:00.000Z",
    "end": null,
    "allDay": false,
    "timezone": "Africa/Johannesburg",
@@ -466,72 +429,6 @@
    "firstSeen": "2026-11-09T10:31:44.896Z"
   },
   {
-   "id": "quicket:407352",
-   "source": "quicket",
-   "sourceName": "Quicket",
-   "sourceId": "407352",
-   "title": "Whisky Tasting",
-   "description": "Whisky Connect creates bespoke tasting experiences for a wide range of client needs.\nThis December we're ending the year in style with our signature tasting at The Tasting Room at Zevenwacht Wine Estate.\nExpect five specially curated whiskies ranging from America",
-   "url": "https://www.quicket.co.za/events/407352-whisky-tasting/",
-   "image": "https://images.quicket.co.za/1019514_247_247.png",
-   "start": "2026-12-23T14:00:00.000Z",
-   "end": "2026-12-23T17:00:00.000Z",
-   "allDay": false,
-   "timezone": "Africa/Johannesburg",
-   "venue": "Zevenwacht Wine Estate",
-   "address": "Stellenbosch Road, Kuils River, Cape Town, Western Cape, South Africa",
-   "city": "Cape Town",
-   "area": "cape-town",
-   "lat": -33.9301,
-   "lng": 18.7296867,
-   "price": null,
-   "organiser": "Whisky Connect",
-   "sourceCategories": [
-    "Food & Drink"
-   ],
-   "categories": [
-    "tastings"
-   ],
-   "score": 8,
-   "alsoOn": [],
-   "firstSeen": "2026-11-09T10:31:44.896Z"
-  },
-  {
-   "id": "quicket:408111",
-   "source": "quicket",
-   "sourceName": "Quicket",
-   "sourceId": "408111",
-   "title": "Sip & Solve: Blind Wine & Whisky Tasting",
-   "description": "SIP & SOLVE – A MYSTERY OF WINE & WHISKY\nPrice: R375 per person\nGet ready for an intriguing and unconventional journey into the world of wine and whisky.\nMove between different tasting stations, follow th",
-   "url": "https://www.quicket.co.za/events/408111-sip-solve-blind-wine-whisky-tasting/",
-   "image": "https://images.quicket.co.za/1023917_247_247.jpeg",
-   "start": "2026-12-23T16:30:00.000Z",
-   "end": null,
-   "allDay": false,
-   "dates": [
-    "2026-12-23T16:30:00.000Z",
-    "2026-12-30T16:30:00.000Z"
-   ],
-   "timezone": "Africa/Johannesburg",
-   "venue": "Villion Family Wines (Pty) Ltd",
-   "address": "Rooiheuwel Farm, Bot River, 7185, South Africa, 7185, Bot River, Western Cape, South Africa",
-   "city": "Bot River",
-   "area": "winelands",
-   "lat": -34.2339134,
-   "lng": 19.219738,
-   "price": null,
-   "organiser": "VILLION WINES",
-   "sourceCategories": [
-    "Food & Drink"
-   ],
-   "categories": [
-    "tastings"
-   ],
-   "score": 5,
-   "alsoOn": [],
-   "firstSeen": "2026-11-16T12:17:24.406Z"
-  },
-  {
    "id": "quicket:402898",
    "source": "quicket",
    "sourceName": "Quicket",
@@ -540,11 +437,10 @@
    "description": "Cape Town Festival Of Lights brings a magical festive experience to Meerendal Wine Estate in Durbanville this summer.\nFrom 04 December 2026 to 3 January 2027, wander through a spectacular world of illuminated displays, including the Tunnel Of Lights, Santa's Village, giant Christ",
    "url": "https://www.quicket.co.za/events/402898-cape-town-festival-of-lights/",
    "image": "https://images.quicket.co.za/1009466_247_247.png",
-   "start": "2026-12-23T17:00:00.000Z",
+   "start": "2026-12-24T17:00:00.000Z",
    "end": null,
    "allDay": false,
    "dates": [
-    "2026-12-23T17:00:00.000Z",
     "2026-12-24T17:00:00.000Z",
     "2026-12-26T17:00:00.000Z",
     "2026-12-27T17:00:00.000Z",
@@ -584,11 +480,10 @@
    "description": "The Museum of Dogs is dedicated to celebrating dogs and exploring their role in history as comforters, friends, and workers through captivating stories and interactive displays. Proudly based in Cape Town, we invite v",
    "url": "https://www.quicket.co.za/events/364591-museum-of-dogs-entry-tickets/",
    "image": "https://images.quicket.co.za/0916474_247_247.jpeg",
-   "start": "2026-12-24T08:00:00.000Z",
+   "start": "2026-12-25T08:00:00.000Z",
    "end": null,
    "allDay": false,
    "dates": [
-    "2026-12-24T08:00:00.000Z",
     "2026-12-25T08:00:00.000Z",
     "2026-12-26T08:00:00.000Z",
     "2026-12-27T08:00:00.000Z",
@@ -737,37 +632,6 @@
    "firstSeen": "2026-11-09T10:31:44.896Z"
   },
   {
-   "id": "quicket:408013",
-   "source": "quicket",
-   "sourceName": "Quicket",
-   "sourceId": "408013",
-   "title": "DIY Pottery - Pinch Pot Animal Bells (Thursday)",
-   "description": "Sculpt your own ceramic bell with a special character – a cat, a bunny or any creature you can dream up. Using the pinch-pot method, you'll sculpt a little bell and give it a special character – a cat, a bunny, or any creature you can imagine!\nWe glaze and fire it for you, ready",
-   "url": "https://www.quicket.co.za/events/408013-diy-pottery-pinch-pot-animal-bells-thursday/",
-   "image": "https://images.quicket.co.za/1021285_247_247.png",
-   "start": "2026-12-24T09:00:00.000Z",
-   "end": "2026-12-24T11:00:00.000Z",
-   "allDay": false,
-   "timezone": "Africa/Johannesburg",
-   "venue": "Peppermint Pottery",
-   "address": "Harbour Road 31, 7195, Kleinmond, Western Cape, South Africa",
-   "city": "Kleinmond",
-   "area": "western-cape",
-   "lat": -34.3438034,
-   "lng": 19.0132542,
-   "price": null,
-   "organiser": "Peppermint Pottery Studios",
-   "sourceCategories": [
-    "Hobbies & Interests"
-   ],
-   "categories": [
-    "pottery"
-   ],
-   "score": 11,
-   "alsoOn": [],
-   "firstSeen": "2026-11-11T11:35:42.776Z"
-  },
-  {
    "id": "quicket:359091",
    "source": "quicket",
    "sourceName": "Quicket",
@@ -776,11 +640,10 @@
    "description": "Step into the world of Brush & Brew at Life Is Good Café — where art, connection, and flavour meet under one roof in the heart of Woodstock.\nThis is more than a paint session. It’s a curated creative escape designed for those who want to slow down, sip intentionally, and redi",
    "url": "https://www.quicket.co.za/events/359091-brush-brew-sip-paint-experience-at-life-is-good-caf-woodstock-cape-town/",
    "image": "https://images.quicket.co.za/0879028_247_247.jpeg",
-   "start": "2026-12-24T09:00:00.000Z",
+   "start": "2026-12-25T09:00:00.000Z",
    "end": null,
    "allDay": false,
    "dates": [
-    "2026-12-24T09:00:00.000Z",
     "2026-12-25T09:00:00.000Z",
     "2026-12-26T09:00:00.000Z",
     "2026-12-27T09:00:00.000Z",
@@ -1021,36 +884,41 @@
    "firstSeen": "2026-11-28T12:35:20.098Z"
   },
   {
-   "id": "quicket:412068",
-   "source": "quicket",
-   "sourceName": "Quicket",
-   "sourceId": "412068",
-   "title": "Sip & Paint",
-   "description": "THE SOCIAL PAINT AFFAIR\nSip, Paint & Unwind\nLooking for something exciting to do this festive season\nJoin us for a summer afternoon of creativity, connection and good vibes at a stunning wine farm in Stellenbosch\nWhether yo",
-   "url": "https://www.quicket.co.za/events/412068-sip-paint/",
-   "image": "https://images.quicket.co.za/1036835_247_247.jpeg",
-   "start": "2026-12-26T11:00:00.000Z",
-   "end": "2026-12-26T15:00:00.000Z",
+   "id": "webtickets:1561334797",
+   "source": "webtickets",
+   "sourceName": "Webtickets",
+   "sourceId": "1561334797",
+   "title": "Turkish Mosaic Lamp Workshop",
+   "description": "Turkish Mosaic Lamp Workshops: Create, Connect, and Shine!\nUnleash your creativity and experience the magic of Turkish mosaic art!\nOur Mosaic Lamp Workshops offer a unique, hands-on opportunity to craft your very own stunning mosaic lamp. Perfect for all skill levels, these workshops combine art, culture, and fun in a warm and welcoming environment.\n-Design and assemble a stunning lamp , guided by skilled instructors.\n-Ideal for team-building, celebrations, or a fun day out.\nCandle Holder R500\nMini Table Lamp R950\nTable Lamp R1250\nSwan Lamp R1650\nAladdin Lamp R1750\nMini Moon Lamp R1850\nMoon Lamp R2050\nAll Lamp options Click here to see the lamp options",
+   "url": "https://www.webtickets.co.za/v2/event.aspx?itemid=1561334797",
+   "image": "https://content.webtickets.co.za/TurquoiseHarmonyInstitute/panel_mosiactq_20250106_140621.jpg",
+   "start": "2026-12-26T08:00:00.000Z",
+   "end": null,
    "allDay": false,
    "timezone": "Africa/Johannesburg",
-   "venue": "Val de Vine",
-   "address": "R44, Stellenbosch, 7599, Cape Town, Western Cape, South Africa",
-   "city": "Cape Town",
-   "area": "cape-town",
-   "lat": -33.9825554,
-   "lng": 18.8354568,
-   "price": null,
-   "organiser": "The Social Paint Affair",
+   "venue": "Johannesburg, Prison Break Market",
+   "address": "Johannesburg, Prison Break Market",
+   "city": null,
+   "area": "western-cape",
+   "lat": null,
+   "lng": null,
+   "price": {
+    "text": "R750 – R2250",
+    "amount": 750,
+    "currency": "ZAR",
+    "free": false
+   },
+   "organiser": "TurquoiseHarmonyInstitute",
    "sourceCategories": [
-    "Hobbies & Interests"
+    "Art, Design, Literature",
+    "Workshops & Classes"
    ],
    "categories": [
-    "painting",
-    "tastings"
+    "craft"
    ],
-   "score": 4.5,
+   "score": 6.5,
    "alsoOn": [],
-   "firstSeen": "2026-12-09T17:30:21.297Z"
+   "firstSeen": "2026-12-08T15:01:35.601Z"
   },
   {
    "id": "quicket:411316",
@@ -1081,7 +949,13 @@
     "craft"
    ],
    "score": 6.5,
-   "alsoOn": [],
+   "alsoOn": [
+    {
+     "source": "eventbrite",
+     "sourceName": "Eventbrite",
+     "url": "https://www.eventbrite.com/e/crochet-your-own-plushy-tickets-2006314521743"
+    }
+   ],
    "firstSeen": "2026-12-03T03:19:25.930Z"
   },
   {
@@ -1740,7 +1614,7 @@
    "sourceName": "Meetup",
    "sourceId": "317808575",
    "title": "🏖️ Create & Connect Beach Hangout @ Saunders' Rocks Beach, Sea Point",
-   "description": "Let's enjoy a relaxed summer afternoon by the sea! ☀️🌊\n\nJoin us at **Saunders' Rocks Beach** for an informal beach hangout where we can unwind, enjoy the sunshine and get to know one another.\n\nUnlike our usual Create & Connect socials, this gathering has no structured activities or quiet focus sessions. It's simply an opportunity to spend time together, make new friends and enjoy the outdoors.\n\nI'll be at the beach from **12:30–16:45**, working on some of my art. You're welcome to join whenever it suits you during that time. Stay for an hour or spend the whole afternoon with us!\n\n💬 **Please join the WhatsApp Group for live location pins and updates:**\n\n* [🌿 CPT Hobbies Social Club…",
+   "description": "Let's enjoy a relaxed summer afternoon by the sea! ☀️🌊\n\nJoin us at **Saunders' Rocks Beach** for an informal beach hangout where we can unwind, enjoy the sunshine and get to know one another.\n\nUnlike our usual Create & Connect socials, this gathering has no structured activities or quiet focus sessions. It's simply an opportunity to spend time together, make new friends and enjoy the outdoors.\n\nI'll be at the beach from **12:30–17:00**, working on some of my art. You're welcome to join whenever it suits you during that time. Stay for an hour or spend the whole afternoon with us!\n\n💬 **Please join the WhatsApp Group for live location pins and updates:**\n\n* [🌿 CPT Hobbies Social Club…",
    "url": "https://www.meetup.com/cape-town-hobbyists-meetup-group/events/317808575/",
    "image": "https://secure.meetupstatic.com/photos/event/4/2/0/8/highres_537556904.jpeg",
    "start": "2026-12-27T10:30:00.000Z",
@@ -1791,7 +1665,13 @@
     "textiles"
    ],
    "score": 6,
-   "alsoOn": [],
+   "alsoOn": [
+    {
+     "source": "eventbrite",
+     "sourceName": "Eventbrite",
+     "url": "https://www.eventbrite.com/e/crochet-your-own-bag-tickets-2006314565875"
+    }
+   ],
    "firstSeen": "2026-12-17T10:42:16.175Z"
   },
   {
@@ -1859,6 +1739,37 @@
    "score": 4,
    "alsoOn": [],
    "firstSeen": "2026-11-09T10:31:44.896Z"
+  },
+  {
+   "id": "quicket:408111",
+   "source": "quicket",
+   "sourceName": "Quicket",
+   "sourceId": "408111",
+   "title": "Sip & Solve: Blind Wine & Whisky Tasting",
+   "description": "SIP & SOLVE – A MYSTERY OF WINE & WHISKY\nPrice: R375 per person\nGet ready for an intriguing and unconventional journey into the world of wine and whisky.\nMove between different tasting stations, follow th",
+   "url": "https://www.quicket.co.za/events/408111-sip-solve-blind-wine-whisky-tasting/",
+   "image": "https://images.quicket.co.za/1023917_247_247.jpeg",
+   "start": "2026-12-30T16:30:00.000Z",
+   "end": "2026-12-30T19:00:00.000Z",
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "Villion Family Wines (Pty) Ltd",
+   "address": "Rooiheuwel Farm, Bot River, 7185, South Africa, 7185, Bot River, Western Cape, South Africa",
+   "city": "Bot River",
+   "area": "winelands",
+   "lat": -34.2339134,
+   "lng": 19.219738,
+   "price": null,
+   "organiser": "VILLION WINES",
+   "sourceCategories": [
+    "Food & Drink"
+   ],
+   "categories": [
+    "tastings"
+   ],
+   "score": 5,
+   "alsoOn": [],
+   "firstSeen": "2026-11-16T12:17:24.406Z"
   },
   {
    "id": "quicket:408561",
@@ -2058,6 +1969,48 @@
    "score": 3,
    "alsoOn": [],
    "firstSeen": "2026-11-09T10:31:44.896Z"
+  },
+  {
+   "id": "eventbrite:2005183910053",
+   "source": "eventbrite",
+   "sourceName": "Eventbrite",
+   "sourceId": "2005183910053",
+   "title": "Sandbaai Market",
+   "description": "Get ready to explore cool stalls and tasty treats at the Sandbaai Market—your new favorite weekend hangout!",
+   "url": "https://www.eventbrite.com/e/sandbaai-market-tickets-2005183910053",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198441282%2F135157983178%2F1%2Foriginal.20261121-094628?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=32a537df4df17277434cb65f3e623c01",
+   "start": "2027-01-02T12:00:00.000Z",
+   "end": "2027-01-02T17:00:00.000Z",
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "Sandbaai Saal Hermanus",
+   "address": "71 Main Road, Sandbaai, WC 7200",
+   "city": "Sandbaai",
+   "area": "western-cape",
+   "lat": -34.4229774,
+   "lng": 19.1973384,
+   "price": null,
+   "organiser": null,
+   "sourceCategories": [
+    "City/Town",
+    "Community & Culture",
+    "Festival or Fair",
+    "Communityevent",
+    "Market",
+    "Localvendors",
+    "Freshproduce",
+    "Saturdayvibes",
+    "food_and_drink",
+    "localartisans",
+    "handmadegoods",
+    "sandbaai_market"
+   ],
+   "categories": [
+    "festivals"
+   ],
+   "score": 5,
+   "alsoOn": [],
+   "firstSeen": "2026-12-24T11:04:51.270Z"
   },
   {
    "id": "quicket:412417",
@@ -3143,9 +3096,9 @@
    "source": "quicket",
    "sourceName": "Quicket",
    "sourceId": "413397",
-   "title": "Durbanville Journaling Circle",
+   "title": "Durbanville Journaling Circle (Feb)",
    "description": "Relaxed, guided and welcoming, the Durbanville Journaling Circle meets once a month on a Saturday for 1.5 hours.\nDesigned to support connection while you build a sustainable practice, we create space for ourselves and each other, experience journaling (and its be",
-   "url": "https://www.quicket.co.za/events/413397-durbanville-journaling-circle/",
+   "url": "https://www.quicket.co.za/events/413397-durbanville-journaling-circle-feb/",
    "image": "https://images.quicket.co.za/1039811_247_247.png",
    "start": "2027-02-06T08:00:00.000Z",
    "end": "2027-02-06T09:30:00.000Z",
@@ -3482,6 +3435,103 @@
    "score": 12,
    "alsoOn": [],
    "firstSeen": "2026-12-23T11:03:23.985Z"
+  },
+  {
+   "id": "quicket:413432",
+   "source": "quicket",
+   "sourceName": "Quicket",
+   "sourceId": "413432",
+   "title": "No Straight Lines Art Walk - Saturday 20 February 2027",
+   "description": "February is Cape Town Pride!\nAs part of the Northern Suburbs LGBT market and LGBTQI Art Exhibition on Saturday 20 February at Art.B Gallery, Bellville join us for FREE art walk.\nFeaturing works by more than 30 artists, the exhibition explores the many ways we ex",
+   "url": "https://www.quicket.co.za/events/413432-no-straight-lines-art-walk-saturday-20-february-2027/",
+   "image": "https://images.quicket.co.za/1039861_247_247.jpeg",
+   "start": "2027-02-20T09:00:00.000Z",
+   "end": "2027-02-20T10:30:00.000Z",
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "Art B Gallery",
+   "address": "Carl Van Aswegen Street, Bellville, 7530, Cape Town, Western Cape, South Africa",
+   "city": "Cape Town",
+   "area": "cape-town",
+   "lat": -33.90209,
+   "lng": 18.62445,
+   "price": null,
+   "organiser": "Village Drinks Cape Town & Stellenbosch",
+   "sourceCategories": [
+    "Arts & Culture"
+   ],
+   "categories": [
+    "exhibitions",
+    "festivals"
+   ],
+   "score": 5.5,
+   "alsoOn": [],
+   "firstSeen": "2026-12-24T11:04:51.270Z"
+  },
+  {
+   "id": "quicket:413473",
+   "source": "quicket",
+   "sourceName": "Quicket",
+   "sourceId": "413473",
+   "title": "Cape Town Pride presents My drag story story: ACENTRA WEST",
+   "description": "February is Cape Town Pride!\nAs part of the Northern Suburbs LGBT market and LGBTQI Art Exhibition on Saturday 20 February at Art.B Gallery, Bellville join us for a live transformation & storytelling experience.\nMy drag story story: ACENTRA WEST\n</",
+   "url": "https://www.quicket.co.za/events/413473-cape-town-pride-presents-my-drag-story-story-acentra-west/",
+   "image": "https://images.quicket.co.za/1039951_247_247.jpeg",
+   "start": "2027-02-20T11:00:00.000Z",
+   "end": "2027-02-20T12:00:00.000Z",
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "Art B Gallery",
+   "address": "Carl Van Aswegen Street, Bellville, 7530, Cape Town, Western Cape, South Africa",
+   "city": "Cape Town",
+   "area": "cape-town",
+   "lat": -33.90209,
+   "lng": 18.62445,
+   "price": null,
+   "organiser": "Village Drinks Cape Town & Stellenbosch",
+   "sourceCategories": [
+    "Community"
+   ],
+   "categories": [
+    "exhibitions",
+    "festivals"
+   ],
+   "score": 4,
+   "alsoOn": [],
+   "firstSeen": "2026-12-24T11:04:51.270Z"
+  },
+  {
+   "id": "quicket:413479",
+   "source": "quicket",
+   "sourceName": "Quicket",
+   "sourceId": "413479",
+   "title": "Cape Town Pride Nude Sip and Paint session - Saturday 20 February",
+   "description": "February is Cape Town Pride!\nAs part of the Northern Suburbs LGBT market and LGBTQI Art Exhibition on Saturday 20 February at Art.B Gallery, Bellville join us nude Sip and Paint session.\nThis ain’t your average Sip & Paint!\nA little art, a little naug",
+   "url": "https://www.quicket.co.za/events/413479-cape-town-pride-nude-sip-and-paint-session-saturday-20-february/",
+   "image": "https://images.quicket.co.za/1039960_247_247.jpeg",
+   "start": "2027-02-20T12:30:00.000Z",
+   "end": "2027-02-20T14:30:00.000Z",
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "Art B Gallery",
+   "address": "Carl Van Aswegen Street, Bellville, 7530, Cape Town, Western Cape, South Africa",
+   "city": "Cape Town",
+   "area": "cape-town",
+   "lat": -33.90209,
+   "lng": 18.62445,
+   "price": null,
+   "organiser": "Village Drinks Cape Town & Stellenbosch",
+   "sourceCategories": [
+    "Community"
+   ],
+   "categories": [
+    "painting",
+    "exhibitions",
+    "festivals"
+   ],
+   "score": 10,
+   "alsoOn": [],
+   "firstSeen": "2026-12-24T11:04:51.270Z"
   },
   {
    "id": "quicket:396709",
@@ -3963,9 +4013,9 @@
    "source": "quicket",
    "sourceName": "Quicket",
    "sourceId": "411979",
-   "title": "Durbanville Journaling Circle",
+   "title": "Durbanville Journaling Circle (March)",
    "description": "Relaxed, guided and welcoming, the Durbanville Journaling Circle meets once a month on a Saturday for 1.5 hours.\nDesigned to support connection while you build a sustainable practice, we create space for ourselves and each other, experience journaling (and its be",
-   "url": "https://www.quicket.co.za/events/411979-durbanville-journaling-circle/",
+   "url": "https://www.quicket.co.za/events/411979-durbanville-journaling-circle-march/",
    "image": "https://images.quicket.co.za/1039806_247_247.png",
    "start": "2027-03-06T08:00:00.000Z",
    "end": "2027-03-06T09:30:00.000Z",
@@ -4243,9 +4293,9 @@
    "source": "quicket",
    "sourceName": "Quicket",
    "sourceId": "412739",
-   "title": "Durbanville Journaling Circle",
+   "title": "Durbanville Journaling Circle (April)",
    "description": "Relaxed, guided and welcoming, the Durbanville Journaling Circle meets once a month on a Saturday for 1.5 hours.\nDesigned to support connection while you build a sustainable practice, we create space for ourselves and each other, experience journaling (and its be",
-   "url": "https://www.quicket.co.za/events/412739-durbanville-journaling-circle/",
+   "url": "https://www.quicket.co.za/events/412739-durbanville-journaling-circle-april/",
    "image": "https://images.quicket.co.za/1039808_247_247.png",
    "start": "2027-04-03T08:00:00.000Z",
    "end": "2027-04-03T09:30:00.000Z",
@@ -4305,9 +4355,9 @@
    "source": "quicket",
    "sourceName": "Quicket",
    "sourceId": "412743",
-   "title": "Durbanville Journaling Circle",
+   "title": "Durbanville Journaling Circle (May)",
    "description": "Relaxed, guided and welcoming, the Durbanville Journaling Circle meets once a month on a Saturday for 1.5 hours.\nDesigned to support connection while you build a sustainable practice, we create space for ourselves and each other, experience journaling (and its be",
-   "url": "https://www.quicket.co.za/events/412743-durbanville-journaling-circle/",
+   "url": "https://www.quicket.co.za/events/412743-durbanville-journaling-circle-may/",
    "image": "https://images.quicket.co.za/1039812_247_247.png",
    "start": "2027-05-01T08:00:00.000Z",
    "end": "2027-05-01T09:30:00.000Z",
@@ -4423,6 +4473,49 @@
    "score": 5,
    "alsoOn": [],
    "firstSeen": "2026-11-10T11:57:11.406Z"
+  },
+  {
+   "id": "eventbrite:1995176914861",
+   "source": "eventbrite",
+   "sourceName": "Eventbrite",
+   "sourceId": "1995176914861",
+   "title": "TECHSPO Cape Town 2027 Technology Expo (AI ~ SaaS ~ AdTech ~ MarTech)",
+   "description": "TECHSPO Cape Town Technology Expo (AI ~ SaaS ~ Internet ~ Mobile ~ AdTech ~ MarTech) - October 7, 2027  - Cape Town, South Africa",
+   "url": "https://www.eventbrite.com/e/techspo-cape-town-2027-technology-expo-ai-saas-adtech-martech-tickets-1995176914861",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196025982%2F167645577512%2F1%2Foriginal.20261018-022948?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1c6f722434818c75b50ab97f0cc6dce8",
+   "start": "2027-10-07T07:00:00.000Z",
+   "end": "2027-10-07T15:00:00.000Z",
+   "allDay": false,
+   "timezone": "Africa/Johannesburg",
+   "venue": "Cape Town",
+   "address": "Dock Rd, Victoria & Alfred Waterfront, Cape Town, 8001",
+   "city": "Cape Town",
+   "area": "cape-town",
+   "lat": -33.9107029,
+   "lng": 18.4191167,
+   "price": null,
+   "organiser": null,
+   "sourceCategories": [
+    "Sales & Marketing",
+    "Business & Professional",
+    "Tradeshow, Consumer Show, or Expo",
+    "Marketing",
+    "Tech",
+    "Technology",
+    "Ai",
+    "Saas",
+    "Expo",
+    "Internet",
+    "Martech",
+    "Adtech",
+    "Capetown"
+   ],
+   "categories": [
+    "festivals"
+   ],
+   "score": 4,
+   "alsoOn": [],
+   "firstSeen": "2026-12-24T11:04:51.270Z"
   }
  ]
 }
